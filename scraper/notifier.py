@@ -35,8 +35,11 @@ def send_ntfy(
     topic = (os.environ.get(env_key) or cfg.get("default_topic") or "").strip()
     if not topic:
         return {"status": "skipped", "sent": 0, "note": f"Не задано {env_key}"}
+    # Allow full ntfy URL if accidentally pasted in secret
+    if "/" in topic:
+        topic = topic.rstrip("/").rsplit("/", 1)[-1].strip()
 
-    server = (cfg.get("server") or "https://ntfy.sh").rstrip("/")
+    server = (cfg.get("server") or "https://ntfy.sh").rstrip("/") + "/"
     priority_map = {"min": 1, "low": 2, "default": 3, "high": 4, "urgent": 5}
     prio = priority_map.get(str(cfg.get("priority", "high")).lower(), 4)
 

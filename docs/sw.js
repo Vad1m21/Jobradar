@@ -1,5 +1,5 @@
 /* Job Radar Service Worker — Offline shell + Native Android Web Push */
-const CACHE_NAME = "job-radar-v1";
+const CACHE_NAME = "job-radar-v2";
 const APP_SHELL = [
   "./",
   "./index.html",

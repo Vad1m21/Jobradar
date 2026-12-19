@@ -200,6 +200,21 @@
 
         <div class="card settings-card">
           <div class="card-head">
+            <h2>Відкривати у додатках Android</h2>
+            <span class="badge badge-indigo">Deep links</span>
+          </div>
+          <label class="switch-row" style="padding:4px 0 8px">
+            <span>Work.ua, Robota.ua, Djinni, LinkedIn — у додатку</span>
+            <input id="openInAppsToggle" type="checkbox" checked />
+          </label>
+          <p class="muted" style="margin-bottom:0">
+            Із самої PWA кнопки <strong>«У додаток»</strong> одразу запускають потрібний додаток (якщо не встановлений — відкриється браузер).<br />
+            Щоб перехід у додаток працював і при кліку по <strong>push-сповіщенню ntfy</strong>, один раз увімкни на Android: <em>Налаштування → Додатки → (Work.ua / Robota.ua / Djinni / LinkedIn) → Відкривати за замовчуванням → Відкривати підтримувані посилання</em>.
+          </p>
+        </div>
+
+        <div class="card settings-card">
+          <div class="card-head">
             <h2>3. Стан джерел вакансій</h2>
             <span id="lastRunBadge" class="badge">—</span>
           </div>

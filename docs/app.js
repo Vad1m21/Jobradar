@@ -9,7 +9,17 @@ const STORAGE_KEYS = {
   theme: "jr_theme",
   ntfyTopic: "jr_ntfy_topic",
   vapidKey: "jr_vapid_public_key",
+  openInApps: "jr_open_in_apps",
 };
+
+const ANDROID_APP_PACKAGES = [
+  { match: /(^|\.)work\.ua$/i, pkg: "com.workua.app" },
+  { match: /(^|\.)robota\.ua$/i, pkg: "ua.com.jobs.robota" },
+  { match: /(^|\.)djinni\.co$/i, pkg: "co.djinni.app" },
+  { match: /(^|\.)linkedin\.com$/i, pkg: "com.linkedin.android" },
+];
+
+const IS_ANDROID = /Android/i.test(navigator.userAgent || "");
 
 const DEFAULT_FILTERS = {
   include_keywords: ["qa", "qc", "quality assurance", "manual", "tester", "тестувальник", "тестировщик", "testing"],
@@ -40,9 +50,44 @@ const state = {
   hiddenIds: new Set(loadJson(STORAGE_KEYS.hidden, [])),
   seenIds: new Set(loadJson(STORAGE_KEYS.seen, [])),
   filters: { ...DEFAULT_FILTERS, ...loadJson(STORAGE_KEYS.filters, {}) },
+  openInApps: loadJson(STORAGE_KEYS.openInApps, true),
   deferredInstallPrompt: null,
   swRegistration: null,
 };
+
+function getAndroidPackage(urlStr) {
+  try {
+    const parsed = new URL(urlStr);
+    const hit = ANDROID_APP_PACKAGES.find((entry) => entry.match.test(parsed.hostname));
+    return hit ? hit.pkg : null;
+  } catch {
+    return null;
+  }
+}
+
+function buildJobLink(urlStr) {
+  const safeUrl = String(urlStr || "");
+  if (!safeUrl || !IS_ANDROID || !state.openInApps) {
+    return { href: safeUrl, useIntent: false, pkg: null };
+  }
+  const pkg = getAndroidPackage(safeUrl);
+  if (!pkg) {
+    return { href: safeUrl, useIntent: false, pkg: null };
+  }
+  try {
+    const parsed = new URL(safeUrl);
+    if (parsed.protocol !== "https:" && parsed.protocol !== "http:") {
+      return { href: safeUrl, useIntent: false, pkg: null };
+    }
+    const scheme = parsed.protocol.slice(0, -1);
+    const pathAndQuery = `${parsed.host}${parsed.pathname}${parsed.search}${parsed.hash}`;
+    const fallback = encodeURIComponent(safeUrl);
+    const intentUrl = `intent://${pathAndQuery}#Intent;scheme=${scheme};action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=${pkg};S.browser_fallback_url=${fallback};end`;
+    return { href: intentUrl, useIntent: true, pkg };
+  } catch {
+    return { href: safeUrl, useIntent: false, pkg: null };
+  }
+}
 
 function loadJson(key, fallback) {
   try {
@@ -181,6 +226,11 @@ function renderCard(v) {
   const tagsHtml = (v.matched_tags || [])
     .map((t) => `<span class="tag">${escapeHtml(t)}</span>`)
     .join("");
+  const link = buildJobLink(v.url);
+  const linkAttrs = link.useIntent
+    ? `href="${escapeHtml(link.href)}"`
+    : `href="${escapeHtml(link.href)}" target="_blank" rel="noopener noreferrer"`;
+  const openLabel = link.useIntent ? "У додаток" : "Відкрити";
 
   return `
     <article class="card job-card ${fresh ? "is-new" : ""}" data-id="${escapeHtml(v.id)}">
@@ -193,7 +243,7 @@ function renderCard(v) {
         <span class="job-time">${escapeHtml(formatRelativeTime(v.published_at))}</span>
       </div>
       <h3 class="job-title">
-        <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer" data-action="open">${escapeHtml(v.title)}</a>
+        <a ${linkAttrs} data-action="open">${escapeHtml(v.title)}</a>
       </h3>
       <div class="job-meta">
         <span class="job-company">${escapeHtml(v.company)}</span>
@@ -212,8 +262,8 @@ function renderCard(v) {
         <button class="action-btn" data-action="hide" type="button">
           ${hidden ? "Повернути" : "Сховати"}
         </button>
-        <a class="action-btn action-btn-open" href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer" data-action="open">
-          Відкрити
+        <a class="action-btn action-btn-open" ${linkAttrs} data-action="open">
+          ${openLabel}
         </a>
       </div>
     </article>
@@ -660,6 +710,19 @@ function initEvents() {
     renderFeed();
     showToast("Скинуто до базових фільтрів QA");
   });
+
+  // Open-in-Android-apps toggle
+  const openAppsToggle = document.getElementById("openInAppsToggle");
+  if (openAppsToggle) {
+    openAppsToggle.checked = Boolean(state.openInApps);
+    openAppsToggle.addEventListener("change", () => {
+      state.openInApps = openAppsToggle.checked;
+      saveJson(STORAGE_KEYS.openInApps, state.openInApps);
+      renderFeed();
+      renderSaved();
+      showToast(state.openInApps ? "Вакансії відкриватимуться в додатках" : "Вакансії відкриватимуться в браузері");
+    });
+  }
 
   // ntfy.sh controls
   const topicInput = document.getElementById("ntfyTopicInput");
