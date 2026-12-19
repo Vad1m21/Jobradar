@@ -390,11 +390,13 @@ function renderSources() {
     .map((k) => {
       const info = sources[k] || {};
       const st = info.status || "skipped";
+      const stLabel =
+        st === "blocked" ? "обмежено 403" : st === "skipped" ? "вимкнено/пропущено" : st;
       const dotCls = st === "ok" ? "dot-ok" : st === "error" ? "dot-error" : st === "demo" ? "dot-demo" : "dot-skip";
       const note = info.note ? ` · ${escapeHtml(info.note)}` : "";
       return `
         <div class="source-item">
-          <div><span class="source-dot ${dotCls}"></span><strong>${escapeHtml(labels[k] || k)}</strong><div class="muted" style="margin:0;font-size:.73rem">${escapeHtml(st)}${note}</div></div>
+          <div><span class="source-dot ${dotCls}"></span><strong>${escapeHtml(labels[k] || k)}</strong><div class="muted" style="margin:0;font-size:.73rem">${escapeHtml(stLabel)}${note}</div></div>
           <span class="badge">${info.count || 0} шт.</span>
         </div>
       `;

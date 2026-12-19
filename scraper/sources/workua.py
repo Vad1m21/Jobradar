@@ -78,4 +78,11 @@ def fetch_workua(session: requests.Session, cfg: dict[str, Any]) -> tuple[list[V
 
     if results:
         return results, {"status": "ok", "count": len(results), "note": "; ".join(errors) if errors else ""}
-    return [], {"status": "error", "count": 0, "note": "; ".join(errors) or "Не знайдено карток (можливо, обмежено доступ)"}
+    joined = "; ".join(errors)
+    if "403" in joined:
+        return [], {
+            "status": "blocked",
+            "count": 0,
+            "note": "Work.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Work.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7.",
+        }
+    return [], {"status": "error", "count": 0, "note": joined or "Не знайдено карток"}

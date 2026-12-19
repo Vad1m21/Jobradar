@@ -114,4 +114,11 @@ def fetch_robotaua(session: requests.Session, cfg: dict[str, Any]) -> tuple[list
 
     if results:
         return results, {"status": "ok", "count": len(results), "note": "; ".join(errors) if errors else ""}
-    return [], {"status": "error", "count": 0, "note": "; ".join(errors) or "Порожня відповідь"}
+    joined = "; ".join(errors)
+    if "403" in joined:
+        return [], {
+            "status": "blocked",
+            "count": 0,
+            "note": "Robota.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Robota.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7.",
+        }
+    return [], {"status": "error", "count": 0, "note": joined or "Порожня відповідь"}

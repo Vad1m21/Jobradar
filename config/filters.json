@@ -49,10 +49,13 @@
     "email_alerts": {
       "enabled": false,
       "senders": [
+        "work.ua",
+        "robota.ua",
+        "rabota.ua",
         "jobalerts-noreply@linkedin.com",
         "alert@indeed.com"
       ],
-      "max_emails": 25
+      "max_emails": 30
     }
   },
   "filters": {

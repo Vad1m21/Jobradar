@@ -12,6 +12,7 @@ from scraper.models import normalize_vacancy, parse_salary_usd, score_and_filter
 from scraper.notifier import format_notification
 from scraper.sources.djinni import parse_djinni_html, parse_djinni_rss
 from scraper.sources.dou import parse_dou_html, parse_dou_rss
+from scraper.sources.email_alerts import parse_alert_email
 from scraper.sources.robotaua import parse_robotaua_json
 from scraper.sources.rss_custom import parse_custom_rss
 from scraper.sources.workua import parse_workua_html
@@ -189,6 +190,25 @@ class TestParsers(unittest.TestCase):
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0].company, "EuroSaaS")
         self.assertTrue(items[0].remote)
+
+    def test_email_alerts_work_robota_linkedin(self) -> None:
+        work_html = '<a href="https://www.work.ua/jobs/6123456/">Тестувальник QA (Manual)</a><a href="https://www.work.ua/jobs/6123456/">Переглянути</a>'
+        work_items = parse_alert_email("noreply@work.ua", "Нові вакансії", work_html, "2026-12-19T18:00:00Z")
+        self.assertEqual(len(work_items), 1)
+        self.assertEqual(work_items[0].source, "workua")
+        self.assertEqual(work_items[0].title, "Тестувальник QA (Manual)")
+
+        robota_html = '<a href="https://robota.ua/company123/vacancy999888?utm_source=email">Middle QA Engineer (Web)</a>'
+        robota_items = parse_alert_email("noreply@robota.ua", "Підбірка вакансій", robota_html, "2026-12-19T18:00:00Z")
+        self.assertEqual(len(robota_items), 1)
+        self.assertEqual(robota_items[0].source, "robotaua")
+        self.assertEqual(robota_items[0].url, "https://robota.ua/company123/vacancy999888")
+
+        li_html = '<a href="https://www.linkedin.com/comm/jobs/view/777888999/?trackingId=abc">QA Engineer Remote</a>'
+        li_items = parse_alert_email("jobalerts-noreply@linkedin.com", "QA Engineer alert", li_html, "2026-12-19T18:00:00Z")
+        self.assertEqual(len(li_items), 1)
+        self.assertEqual(li_items[0].source, "linkedin")
+        self.assertEqual(li_items[0].url, "https://www.linkedin.com/jobs/view/777888999")
 
 
 class TestMergeAndNotify(unittest.TestCase):
