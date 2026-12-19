@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-19T17:30:59Z",
+    "last_run": "2026-12-19T20:17:21Z",
     "is_demo": false,
     "total_vacancies": 52,
-    "new_this_run": 52,
-    "fetched_raw": 101,
+    "new_this_run": 0,
+    "fetched_raw": 150,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 76,
+        "count": 75,
         "note": ""
       },
       "dou": {
@@ -25,9 +25,9 @@
         "note": "https://www.work.ua/jobs-kyiv-qa/: 403 Client Error: Forbidden for url: https://www.work.ua/jobs-kyiv-qa/; https://www.work.ua/jobs-remote-qa/: 403 Client Error: Forbidden for url: https://www.work.ua/jobs-remote-qa/"
       },
       "robotaua": {
-        "status": "error",
-        "count": 0,
-        "note": "API 'QA Engineer': 403 Client Error: Forbidden for url: https://api.robota.ua/vacancy/search?keyWords=QA+Engineer&count=25; API 'Manual QA': 403 Client Error: Forbidden for url: https://api.robota.ua/vacancy/search?keyWords=Manual+QA&count=25; HTML fallback: 403 Client Error: Forbidden for url: https://robota.ua/zapros/qa/ukraine"
+        "status": "ok",
+        "count": 50,
+        "note": ""
       },
       "custom_rss": {
         "status": "skipped",
@@ -40,22 +40,8 @@
       }
     },
     "notifications": {
-      "attempted": 3,
-      "ntfy": {
-        "status": "ok",
-        "sent": 3,
-        "note": ""
-      },
-      "web_push": {
-        "status": "skipped",
-        "sent": 0,
-        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
-      },
-      "telegram": {
-        "status": "disabled",
-        "sent": 0
-      },
-      "sent_total": 3
+      "status": "skipped",
+      "sent_total": 0
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -145,7 +131,7 @@
         "Manual",
         "Functional"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6abb921fb9be3520",
@@ -167,7 +153,7 @@
         "Manual",
         "Smoke"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4a06bf29f5da9017",
@@ -189,7 +175,7 @@
         "Manual",
         "CRM"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0d400afe8bc7b142",
@@ -210,7 +196,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "eb89d1b0067cd965",
@@ -233,7 +219,7 @@
         "API",
         "Postman"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "412b5a12c2858125",
@@ -253,7 +239,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "542cd0df5dd96ea9",
@@ -274,7 +260,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "150fa4082c0db53b",
@@ -294,7 +280,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5a9338d363ea1542",
@@ -315,7 +301,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9a9ecab44223abb7",
@@ -338,7 +324,7 @@
         "Manual",
         "Web"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e05413acc71d50d4",
@@ -358,7 +344,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "de15cd635bd6e023",
@@ -378,7 +364,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2dd9541bddbdff0b",
@@ -398,7 +384,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1f572a14b0b3f8ec",
@@ -423,7 +409,7 @@
         "Regression",
         "Smoke"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "90cb5f89e8afdfcf",
@@ -443,7 +429,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9f3b7a69bf884641",
@@ -463,7 +449,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5bd10a74ea49eabc",
@@ -483,7 +469,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7c31b50a682bce88",
@@ -503,7 +489,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "39f40bac82cf1dac",
@@ -524,7 +510,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "dca21fcef9deb1f4",
@@ -544,7 +530,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "fc2aec85a845ce8e",
@@ -565,7 +551,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8cfb9a1386dda939",
@@ -585,7 +571,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "80af236d49c5f6e2",
@@ -606,7 +592,7 @@
         "QA",
         "Web"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "163eeba9a3cffccc",
@@ -627,7 +613,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "332110333c01573a",
@@ -651,7 +637,7 @@
         "SQL",
         "API"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "647c7b63a80cc7bb",
@@ -672,7 +658,7 @@
         "QA",
         "SaaS"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9f9a65277c46148a",
@@ -694,7 +680,7 @@
         "Manual",
         "Web"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1a141d51521847eb",
@@ -715,7 +701,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2dfdccfd05a12d9b",
@@ -737,7 +723,7 @@
         "Manual",
         "Functional"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f39e04af4c96362e",
@@ -757,7 +743,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "14eb1205231e175f",
@@ -777,7 +763,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3b20aea941591de5",
@@ -797,7 +783,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "19d10125e931bc73",
@@ -818,7 +804,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "deaed0ada233aa51",
@@ -838,7 +824,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ef00bb3f696262e6",
@@ -860,7 +846,7 @@
         "Manual",
         "Web"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e1e2c9b11752ee2b",
@@ -880,7 +866,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "2e49b458b72ccbc7",
@@ -901,7 +887,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1317320ca15e3b00",
@@ -923,7 +909,7 @@
         "Manual",
         "SaaS"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "c39096fa95557b3f",
@@ -945,7 +931,7 @@
         "Manual",
         "Web"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1522e4e6fb30fc83",
@@ -965,7 +951,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a952965e6c31305b",
@@ -986,7 +972,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ac52f068c4f3a24a",
@@ -1006,7 +992,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9889aa644f8f8958",
@@ -1028,7 +1014,7 @@
         "Manual",
         "Web"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4c950792dcc373ae",
@@ -1050,7 +1036,7 @@
         "Manual",
         "Web"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "965b5c6ece8ff800",
@@ -1070,7 +1056,7 @@
       "matched_tags": [
         "Quality Assurance"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b1d1847b48eea809",
@@ -1090,7 +1076,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0fe2c33c13c409e6",
@@ -1111,7 +1097,7 @@
         "QA",
         "Web"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "51fbb1ed24974c43",
@@ -1131,7 +1117,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "23fdc659342bcc73",
@@ -1152,7 +1138,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "80d023c3ae822de2",
@@ -1172,7 +1158,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0881488f13b9408f",
@@ -1192,7 +1178,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "fae57a061c02a241",
@@ -1213,7 +1199,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     }
   ]
 }
