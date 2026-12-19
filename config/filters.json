@@ -1,0 +1,144 @@
+{
+  "profile_name": "QA Engineer (Manual & Web)",
+  "sources": {
+    "djinni": {
+      "enabled": true,
+      "rss_urls": [
+        "https://djinni.co/jobs/rss/?primary_keyword=QA"
+      ],
+      "html_urls": [
+        "https://djinni.co/jobs/?primary_keyword=QA"
+      ]
+    },
+    "dou": {
+      "enabled": true,
+      "rss_urls": [
+        "https://jobs.dou.ua/vacancies/feeds/?category=QA"
+      ],
+      "html_urls": [
+        "https://jobs.dou.ua/vacancies/?category=QA"
+      ]
+    },
+    "workua": {
+      "enabled": true,
+      "urls": [
+        "https://www.work.ua/jobs-kyiv-qa/",
+        "https://www.work.ua/jobs-remote-qa/"
+      ]
+    },
+    "robotaua": {
+      "enabled": true,
+      "keywords": [
+        "QA Engineer",
+        "Manual QA"
+      ],
+      "city_id": 1,
+      "include_remote": true
+    },
+    "custom_rss": {
+      "enabled": true,
+      "feeds": [
+        {
+          "name": "LinkedIn / Indeed RSS",
+          "url": "",
+          "source": "linkedin",
+          "enabled": false
+        }
+      ]
+    },
+    "email_alerts": {
+      "enabled": false,
+      "senders": [
+        "jobalerts-noreply@linkedin.com",
+        "alert@indeed.com"
+      ],
+      "max_emails": 25
+    }
+  },
+  "filters": {
+    "include_keywords": [
+      "qa",
+      "qc",
+      "quality assurance",
+      "manual",
+      "tester",
+      "тестувальник",
+      "тестировщик",
+      "testing"
+    ],
+    "boost_keywords": [
+      "manual",
+      "web",
+      "saas",
+      "functional",
+      "regression",
+      "smoke",
+      "ui/ux",
+      "cross-browser",
+      "responsive",
+      "sql",
+      "postgresql",
+      "rest api",
+      "api",
+      "postman",
+      "swagger",
+      "devtools",
+      "grafana",
+      "jira",
+      "agile",
+      "scrum",
+      "google analytics",
+      "crm",
+      "hotjar",
+      "pixel",
+      "utm"
+    ],
+    "exclude_keywords": [
+      "lead qa",
+      "head of qa",
+      "qa director",
+      "architect",
+      "1c",
+      "1с"
+    ],
+    "locations": [
+      "kyiv",
+      "київ",
+      "kiev",
+      "remote",
+      "віддалено",
+      "удаленно",
+      "ukraine",
+      "україна",
+      "all ukraine",
+      "вся україна",
+      "anywhere"
+    ],
+    "remote_only": false,
+    "min_salary_usd": 0,
+    "min_match_score": 0,
+    "max_age_days": 14,
+    "notify_min_score": 25,
+    "max_notifications_per_run": 10
+  },
+  "notifications": {
+    "ntfy": {
+      "enabled": true,
+      "server": "https://ntfy.sh",
+      "topic_env": "NTFY_TOPIC",
+      "default_topic": "",
+      "priority": "high"
+    },
+    "web_push": {
+      "enabled": true
+    },
+    "telegram": {
+      "enabled": false
+    }
+  },
+  "app": {
+    "title": "Job Radar — QA Вакансії",
+    "max_vacancies_stored": 250,
+    "check_interval_minutes": 15
+  }
+}

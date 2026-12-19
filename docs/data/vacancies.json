@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "app_title": "Job Radar — QA Вакансії",
+    "profile_name": "QA Engineer (Manual & Web)",
+    "last_run": "2026-12-19T16:55:14Z",
+    "is_demo": true,
+    "total_vacancies": 6,
+    "new_this_run": 6,
+    "fetched_raw": 6,
+    "check_interval_minutes": 15,
+    "sources": {
+      "djinni": {
+        "status": "demo",
+        "count": 2,
+        "note": "Демо-режим"
+      },
+      "dou": {
+        "status": "demo",
+        "count": 1,
+        "note": "Демо-режим"
+      },
+      "workua": {
+        "status": "demo",
+        "count": 1,
+        "note": "Демо-режим"
+      },
+      "robotaua": {
+        "status": "demo",
+        "count": 1,
+        "note": "Демо-режим"
+      },
+      "custom_rss": {
+        "status": "demo",
+        "count": 1,
+        "note": "Демо-режим"
+      }
+    },
+    "notifications": {
+      "status": "skipped",
+      "sent_total": 0
+    },
+    "filters_snapshot": {
+      "include_keywords": [
+        "qa",
+        "qc",
+        "quality assurance",
+        "manual",
+        "tester",
+        "тестувальник",
+        "тестировщик",
+        "testing"
+      ],
+      "boost_keywords": [
+        "manual",
+        "web",
+        "saas",
+        "functional",
+        "regression",
+        "smoke",
+        "ui/ux",
+        "cross-browser",
+        "responsive",
+        "sql",
+        "postgresql",
+        "rest api",
+        "api",
+        "postman",
+        "swagger",
+        "devtools",
+        "grafana",
+        "jira",
+        "agile",
+        "scrum",
+        "google analytics",
+        "crm",
+        "hotjar",
+        "pixel",
+        "utm"
+      ],
+      "exclude_keywords": [
+        "lead qa",
+        "head of qa",
+        "qa director",
+        "architect",
+        "1c",
+        "1с"
+      ],
+      "locations": [
+        "kyiv",
+        "київ",
+        "kiev",
+        "remote",
+        "віддалено",
+        "удаленно",
+        "ukraine",
+        "україна",
+        "all ukraine",
+        "вся україна",
+        "anywhere"
+      ],
+      "remote_only": false,
+      "min_salary_usd": 0,
+      "min_match_score": 0,
+      "max_age_days": 14,
+      "notify_min_score": 25,
+      "max_notifications_per_run": 10
+    }
+  },
+  "vacancies": [
+    {
+      "id": "204b39eadcd2fe46",
+      "source": "djinni",
+      "source_label": "Djinni",
+      "title": "Middle Manual QA Engineer (Web / SaaS)",
+      "company": "BrightStack SaaS",
+      "url": "https://djinni.co/jobs",
+      "location": "Kyiv / Remote",
+      "remote": true,
+      "salary": "$1600–2200",
+      "salary_usd": 2200,
+      "summary": "Functional, regression & cross-browser testing of a responsive SaaS web platform. Chrome DevTools, REST API (Postman), PostgreSQL verification, Jira, Agile/Scrum.",
+      "published_at": "2026-12-19T16:37:14Z",
+      "fetched_at": "2026-12-19T16:55:14Z",
+      "match_score": 100,
+      "matched_tags": [
+        "QA",
+        "Manual",
+        "Remote",
+        "Web",
+        "SaaS",
+        "Functional"
+      ],
+      "is_new": true,
+      "is_demo": true
+    },
+    {
+      "id": "122484650056462b",
+      "source": "dou",
+      "source_label": "DOU",
+      "title": "QA Engineer (Manual + API)",
+      "company": "NovaCloud Systems",
+      "url": "https://jobs.dou.ua/vacancies?category=QA",
+      "location": "Київ, віддалено",
+      "remote": true,
+      "salary": "$1500–2000",
+      "salary_usd": 2000,
+      "summary": "Шукаємо уважного QA Engineer для тестування веб-додатку: smoke/regression чеклісти, Swagger, Postman, аналіз логів у Grafana, SQL-запити (PostgreSQL).",
+      "published_at": "2026-12-19T15:50:14Z",
+      "fetched_at": "2026-12-19T16:55:14Z",
+      "match_score": 100,
+      "matched_tags": [
+        "QA",
+        "Manual",
+        "Remote",
+        "Regression",
+        "Smoke",
+        "SQL"
+      ],
+      "is_new": true,
+      "is_demo": true
+    },
+    {
+      "id": "8c56ad709713c9a2",
+      "source": "workua",
+      "source_label": "Work.ua",
+      "title": "Тестувальник веб-сайтів (Manual QA)",
+      "company": "Digital Craft Studio",
+      "url": "https://www.work.ua/jobs-kyiv-qa",
+      "location": "Київ",
+      "remote": false,
+      "salary": "55 000–70 000 грн",
+      "salary_usd": 1687,
+      "summary": "UI/UX та адаптивне тестування сайтів, перевірка Google Analytics, Facebook Pixel, Hotjar, UTM-міток та CRM інтеграцій. Робота в офісі або гібридно.",
+      "published_at": "2026-12-19T13:45:14Z",
+      "fetched_at": "2026-12-19T16:55:14Z",
+      "match_score": 87,
+      "matched_tags": [
+        "QA",
+        "Manual",
+        "UI/UX",
+        "Google Analytics",
+        "CRM",
+        "Hotjar"
+      ],
+      "is_new": true,
+      "is_demo": true
+    },
+    {
+      "id": "96f461343f2f0c51",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Junior+/Middle QA Engineer (Remote)",
+      "company": "FinFlow Ukraine",
+      "url": "https://robota.ua/zapros/qa/ukraine",
+      "location": "Віддалено",
+      "remote": true,
+      "salary": "60 000–85 000 грн",
+      "salary_usd": 2048,
+      "summary": "Тестування фінтех веб-платформи: баг-репорти в Jira, тест-кейси, інтеграційне тестування REST API, робота з логами та SQL базою даних.",
+      "published_at": "2026-12-19T11:35:14Z",
+      "fetched_at": "2026-12-19T16:55:14Z",
+      "match_score": 70,
+      "matched_tags": [
+        "QA",
+        "Remote",
+        "SQL",
+        "REST API",
+        "API",
+        "Jira"
+      ],
+      "is_new": true,
+      "is_demo": true
+    },
+    {
+      "id": "ac17d3bbaba36005",
+      "source": "djinni",
+      "source_label": "Djinni",
+      "title": "Manual QA Specialist (Product Team)",
+      "company": "Pagely Labs",
+      "url": "https://djinni.co/jobs?primary_keyword=QA",
+      "location": "Remote (Ukraine)",
+      "remote": true,
+      "salary": "$1400–1900",
+      "salary_usd": 1900,
+      "summary": "Тестування конструктора сайтів (website builder), cross-browser перевірки, Chrome DevTools Network/Console, тісна співпраця з розробниками та продакт-менеджерами.",
+      "published_at": "2026-12-19T07:55:14Z",
+      "fetched_at": "2026-12-19T16:55:14Z",
+      "match_score": 69,
+      "matched_tags": [
+        "QA",
+        "Manual",
+        "Remote",
+        "Cross-Browser",
+        "Devtools"
+      ],
+      "is_new": true,
+      "is_demo": true
+    },
+    {
+      "id": "082950623511ecd8",
+      "source": "linkedin",
+      "source_label": "LinkedIn",
+      "title": "QA Engineer — Web Applications (Remote EU/UA)",
+      "company": "EuroWeb Analytics",
+      "url": "https://www.linkedin.com/jobs",
+      "location": "Remote",
+      "remote": true,
+      "salary": "€1800–2400",
+      "salary_usd": 2592,
+      "summary": "Manual functional & regression testing for web analytics SaaS. Event tracking, CRM connectors, Jira, Postman, basic SQL.",
+      "published_at": "2026-12-19T00:35:14Z",
+      "fetched_at": "2026-12-19T16:55:14Z",
+      "match_score": 99,
+      "matched_tags": [
+        "QA",
+        "Remote",
+        "Manual",
+        "Web",
+        "SaaS",
+        "Functional"
+      ],
+      "is_new": true,
+      "is_demo": true
+    }
+  ]
+}

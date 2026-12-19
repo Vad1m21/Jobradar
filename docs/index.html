@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f172a" id="metaThemeColor" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="description" content="Job Radar — моніторинг нових QA вакансій (Djinni, DOU, Work.ua, Robota.ua, LinkedIn/RSS) з push-сповіщеннями на Android." />
+  <title>Job Radar — QA Вакансії</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top App Bar -->
+    <header class="topbar">
+      <div class="brand">
+        <img src="./icons/icon-192.png" alt="Job Radar" class="brand-icon" />
+        <div class="brand-text">
+          <h1>Job Radar</h1>
+          <p id="subtitleText" class="subtitle">Оновлення...</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="refreshBtn" class="icon-btn" title="Оновити вакансії" aria-label="Оновити вакансії">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><polyline points="21 3 21 9 15 9"/></svg>
+        </button>
+        <button id="themeBtn" class="icon-btn" title="Змінити тему" aria-label="Змінити тему">
+          <svg id="themeIconSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg id="themeIconMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Install banner (shown when Android supports PWA install) -->
+    <div id="installBanner" class="banner banner-install hidden">
+      <div>
+        <strong>Встановити як Android-додаток</strong>
+        <span>Швидкий доступ з головного екрану та сповіщення</span>
+      </div>
+      <div class="banner-actions">
+        <button id="installBtn" class="btn btn-primary btn-sm">Встановити</button>
+        <button id="dismissInstallBtn" class="icon-btn icon-btn-sm" aria-label="Закрити">✕</button>
+      </div>
+    </div>
+
+    <!-- Demo banner -->
+    <div id="demoBanner" class="banner banner-demo hidden">
+      <div>
+        <strong>Демо-стрічка для перегляду</strong>
+        <span>Після першого запуску GitHub Actions тут з'являться реальні вакансії.</span>
+      </div>
+      <button id="dismissDemoBtn" class="icon-btn icon-btn-sm" aria-label="Закрити">✕</button>
+    </div>
+
+    <main class="content">
+      <!-- FEED TAB -->
+      <section id="tab-feed" class="tab-panel active">
+        <div class="search-row">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+            <input id="searchInput" type="search" placeholder="Пошук: Manual, API, SaaS, компанія..." autocomplete="off" />
+            <button id="clearSearchBtn" class="clear-btn hidden" aria-label="Очистити">✕</button>
+          </div>
+          <select id="sortSelect" class="sort-select" aria-label="Сортування">
+            <option value="newest">Найновіші</option>
+            <option value="score">За збігом</option>
+            <option value="salary">За зарплатою</option>
+          </select>
+        </div>
+
+        <div class="chips-scroll" id="sourceChips">
+          <button class="chip active" data-source="all">Всі</button>
+          <button class="chip" data-source="djinni">Djinni</button>
+          <button class="chip" data-source="dou">DOU</button>
+          <button class="chip" data-source="workua">Work.ua</button>
+          <button class="chip" data-source="robotaua">Robota.ua</button>
+          <button class="chip" data-source="linkedin">LinkedIn / RSS</button>
+        </div>
+
+        <div class="quick-toggles">
+          <button id="toggleNewOnly" class="pill-toggle" type="button">● Тільки нові</button>
+          <button id="toggleRemoteOnly" class="pill-toggle" type="button">🌍 Remote</button>
+          <span id="feedCountBadge" class="count-label">0 вакансій</span>
+        </div>
+
+        <div id="feedList" class="cards-list"></div>
+      </section>
+
+      <!-- SAVED TAB -->
+      <section id="tab-saved" class="tab-panel">
+        <div class="segmented">
+          <button id="segSaved" class="seg-btn active" type="button">Збережені (<span id="savedCount">0</span>)</button>
+          <button id="segApplied" class="seg-btn" type="button">Відгуки (<span id="appliedCount">0</span>)</button>
+          <button id="segHidden" class="seg-btn" type="button">Сховані (<span id="hiddenCount">0</span>)</button>
+        </div>
+        <div class="saved-actions">
+          <button id="exportSavedCsvBtn" class="btn btn-ghost btn-sm">Експорт CSV</button>
+          <button id="clearHiddenBtn" class="btn btn-ghost btn-sm hidden">Показати всі сховані</button>
+        </div>
+        <div id="savedList" class="cards-list"></div>
+      </section>
+
+      <!-- FILTERS TAB -->
+      <section id="tab-filters" class="tab-panel">
+        <div class="card settings-card">
+          <div class="card-head">
+            <h2>Фільтри профілю</h2>
+            <span class="badge badge-indigo">QA Manual / Web</span>
+          </div>
+          <p class="muted">Зміни діють миттєво у додатку на телефоні. Щоб застосувати їх і в хмарному моніторингу 24/7 — натисни «Експорт filters.json» та онови файл у GitHub.</p>
+
+          <label class="field">
+            <span>Обов'язкові слова (хоча б одне)</span>
+            <textarea id="fInclude" rows="2" placeholder="qa, qc, manual, тестувальник"></textarea>
+          </label>
+
+          <label class="field">
+            <span>Пріоритетні навички (підвищують збіг %)</span>
+            <textarea id="fBoost" rows="3" placeholder="manual, web, saas, sql, postgresql, postman, grafana"></textarea>
+          </label>
+
+          <label class="field">
+            <span>Стоп-слова у назві (виключити)</span>
+            <textarea id="fExclude" rows="2" placeholder="lead qa, head of qa, 1c"></textarea>
+          </label>
+
+          <label class="field">
+            <span>Міста / локації (через кому)</span>
+            <input id="fLocations" type="text" placeholder="kyiv, київ, remote, ukraine" />
+          </label>
+
+          <div class="field-row">
+            <label class="field">
+              <span>Мін. зарплата ($)</span>
+              <input id="fMinSalary" type="number" min="0" step="100" value="0" />
+            </label>
+            <label class="field">
+              <span>Мін. збіг (<span id="fMinScoreVal">0</span>%)</span>
+              <input id="fMinScore" type="range" min="0" max="90" step="5" value="0" />
+            </label>
+          </div>
+
+          <label class="switch-row">
+            <span>Показувати тільки Remote-вакансії</span>
+            <input id="fRemoteOnly" type="checkbox" />
+          </label>
+
+          <div class="btn-row">
+            <button id="saveFiltersBtn" class="btn btn-primary">Застосувати</button>
+            <button id="exportFiltersBtn" class="btn btn-secondary">Експорт filters.json</button>
+          </div>
+          <button id="resetFiltersBtn" class="btn btn-ghost btn-block">Скинути до базових (з CV)</button>
+        </div>
+      </section>
+
+      <!-- NOTIFICATIONS & STATUS TAB -->
+      <section id="tab-alerts" class="tab-panel">
+        <div class="card settings-card">
+          <div class="card-head">
+            <h2>1. Push-сповіщення на Android (ntfy)</h2>
+            <span class="badge badge-emerald">24/7 безкоштовно</span>
+          </div>
+          <p class="muted">Найпростіший спосіб отримувати миттєві сповіщення на телефон, коли GitHub Actions знаходить нову вакансію. Встанови <strong>ntfy</strong> з Google Play і підпишись на свою приватну тему:</p>
+
+          <div class="topic-row">
+            <input id="ntfyTopicInput" type="text" placeholder="job-radar-qa-xxxxx" />
+            <button id="genTopicBtn" class="btn btn-ghost btn-sm" title="Згенерувати">Нова</button>
+          </div>
+          <div class="btn-row">
+            <button id="copyTopicBtn" class="btn btn-secondary btn-sm">Копіювати тему</button>
+            <button id="testNtfyBtn" class="btn btn-primary btn-sm">Тестовий Push</button>
+          </div>
+          <p id="ntfyStatus" class="status-line"></p>
+        </div>
+
+        <div class="card settings-card">
+          <div class="card-head">
+            <h2>2. Сповіщення самої PWA</h2>
+            <span id="webNotifBadge" class="badge">Перевірка...</span>
+          </div>
+          <p class="muted">Отримуй сповіщення безпосередньо від Job Radar під час перевірки нових вакансій (або підключи VAPID Web Push через GitHub Secrets).</p>
+          <div class="btn-row">
+            <button id="enableNotifBtn" class="btn btn-primary btn-sm">Увімкнути сповіщення</button>
+            <button id="testWebNotifBtn" class="btn btn-secondary btn-sm">Тест у додатку</button>
+          </div>
+          <div id="vapidBlock" class="vapid-block">
+            <label class="field">
+              <span>VAPID Public Key (опційно, для фонового Web Push)</span>
+              <input id="vapidPublicKeyInput" type="text" placeholder="BEl62iUYgUivxIkv69yViEuiBI..." />
+            </label>
+            <button id="subscribePushBtn" class="btn btn-ghost btn-sm">Отримати PushSubscription JSON</button>
+          </div>
+          <p id="webNotifStatus" class="status-line"></p>
+        </div>
+
+        <div class="card settings-card">
+          <div class="card-head">
+            <h2>3. Стан джерел вакансій</h2>
+            <span id="lastRunBadge" class="badge">—</span>
+          </div>
+          <div id="sourcesStatusList" class="sources-list"></div>
+        </div>
+
+        <div class="card settings-card">
+          <h2>Як додати LinkedIn / Indeed / Telegram</h2>
+          <ul class="tips-list">
+            <li><strong>LinkedIn / Indeed:</strong> увімкни Job Alerts на email або встав RSS-посилання у <code>config/filters.json → sources.custom_rss.feeds</code>.</li>
+            <li><strong>Telegram (опційно):</strong> додай GitHub Secrets <code>TELEGRAM_BOT_TOKEN</code> і <code>TELEGRAM_CHAT_ID</code> — бот автоматично дублюватиме сповіщення.</li>
+            <li><strong>Android екран:</strong> у Chrome натисни ⋮ → «Додати на головний екран» / «Установити додаток».</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="bottom-nav" aria-label="Навігація">
+      <button class="nav-item active" data-tab="feed" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
+        <span>Стрічка</span>
+        <b id="navNewBadge" class="nav-dot hidden">0</b>
+      </button>
+      <button class="nav-item" data-tab="saved" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+        <span>Збережені</span>
+      </button>
+      <button class="nav-item" data-tab="filters" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+        <span>Фільтри</span>
+      </button>
+      <button class="nav-item" data-tab="alerts" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span>Сповіщення</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
