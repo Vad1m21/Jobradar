@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-22T14:54:42Z",
+    "last_run": "2026-12-22T20:44:11Z",
     "is_demo": false,
-    "total_vacancies": 87,
-    "new_this_run": 4,
-    "fetched_raw": 151,
+    "total_vacancies": 85,
+    "new_this_run": 0,
+    "fetched_raw": 199,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 74,
+        "count": 72,
         "note": ""
       },
       "dou": {
@@ -25,9 +25,9 @@
         "note": "Work.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Work.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
       },
       "robotaua": {
-        "status": "blocked",
-        "count": 0,
-        "note": "Robota.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Robota.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
+        "status": "ok",
+        "count": 50,
+        "note": ""
       },
       "custom_rss": {
         "status": "skipped",
@@ -41,22 +41,8 @@
       }
     },
     "notifications": {
-      "attempted": 4,
-      "ntfy": {
-        "status": "ok",
-        "sent": 4,
-        "note": ""
-      },
-      "web_push": {
-        "status": "skipped",
-        "sent": 0,
-        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
-      },
-      "telegram": {
-        "status": "disabled",
-        "sent": 0
-      },
-      "sent_total": 4
+      "status": "skipped",
+      "sent_total": 0
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -127,6 +113,28 @@
   },
   "vacancies": [
     {
+      "id": "ef00bb3f696262e6",
+      "source": "djinni",
+      "source_label": "Djinni",
+      "title": "Manual QA Engineer (Web, Android, iOS)",
+      "company": "Не вказано",
+      "url": "https://djinni.co/jobs/645833-manual-qa-engineer-web-android-ios",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "OSTCHEM — промисловий холдинг, що об’єднує підприємства хімічної галузі. Наша ІТ-команда розробляє корпоративні системи для автоматизації бізнес-процесів, а також вебсервіси й мобільні застосунки для клієнтів і партнерів. Шукаємо Manual QA Engineer із понад одним роком досвіду . Ви тестуватимете корпоративні рішення на Creatio, комерційні вебпродукти, мобіл…",
+      "published_at": "2026-12-22T19:55:23Z",
+      "fetched_at": "2026-12-19T17:30:58Z",
+      "match_score": 53,
+      "matched_tags": [
+        "QA",
+        "Manual",
+        "Web"
+      ],
+      "is_new": false
+    },
+    {
       "id": "3b20aea941591de5",
       "source": "djinni",
       "source_label": "Djinni",
@@ -164,7 +172,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "76cd16c3bd538571",
@@ -204,7 +212,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9fc91795906aa12d",
@@ -224,7 +232,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f61d7a39001f4f7e",
@@ -246,7 +254,7 @@
         "Manual",
         "Functional"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "9d4ea10e160c8d03",
@@ -1709,28 +1717,6 @@
       "is_new": false
     },
     {
-      "id": "ef00bb3f696262e6",
-      "source": "djinni",
-      "source_label": "Djinni",
-      "title": "Manual QA Engineer (Web, Android, iOS)",
-      "company": "Не вказано",
-      "url": "https://djinni.co/jobs/645833-manual-qa-engineer-web-android-ios",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "OSTCHEM — промисловий холдинг, що об’єднує підприємства хімічної галузі. Наша ІТ-команда розробляє корпоративні системи для автоматизації бізнес-процесів, а також вебсервіси й мобільні застосунки для клієнтів і партнерів. Шукаємо Manual QA Engineer із понад одним роком досвіду . Ви тестуватимете корпоративні рішення на Creatio, комерційні вебпродукти, мобіл…",
-      "published_at": "2026-12-11T13:30:53Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 53,
-      "matched_tags": [
-        "QA",
-        "Manual",
-        "Web"
-      ],
-      "is_new": false
-    },
-    {
       "id": "e1e2c9b11752ee2b",
       "source": "djinni",
       "source_label": "Djinni",
@@ -1895,48 +1881,6 @@
         "QA",
         "Manual",
         "Web"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "4c950792dcc373ae",
-      "source": "djinni",
-      "source_label": "Djinni",
-      "title": "Intern QA Engineer (Game)",
-      "company": "Не вказано",
-      "url": "https://djinni.co/jobs/858960-intern-qa-engineer-game",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "QATestLab is an international provider of independent testing services with 20+ years of experience delivering QA support across multiple industries — from eCommerce, banking, and healthcare to gaming, media, and telecom. Our service portfolio includes manual testing and test automation services for web, desktop, mobile, and cloud applications. We are looki…",
-      "published_at": "2026-12-08T17:12:10Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 45,
-      "matched_tags": [
-        "QA",
-        "Manual",
-        "Web"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "965b5c6ece8ff800",
-      "source": "djinni",
-      "source_label": "Djinni",
-      "title": "Quality Assurance Engineer",
-      "company": "Не вказано",
-      "url": "https://djinni.co/jobs/861646-quality-assurance-engineer",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Продуктова MilTech-компанія шукає Quality Assurance Engineer для роботи з якістю виробничих процесів, компонентів і готових безпілотних систем. Компанія розробляє оборонні технології, зокрема безпілотні платформи та системи автономної навігації. Має виробничі потужності в Європі та співпрацює з міжнародними інженерними командами. Позиція передбачає роботу з…",
-      "published_at": "2026-12-08T16:10:00Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 35,
-      "matched_tags": [
-        "Quality Assurance"
       ],
       "is_new": false
     }
