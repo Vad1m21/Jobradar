@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-21T17:46:41Z",
+    "last_run": "2026-12-22T00:16:09Z",
     "is_demo": false,
     "total_vacancies": 84,
-    "new_this_run": 15,
-    "fetched_raw": 214,
+    "new_this_run": 1,
+    "fetched_raw": 145,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 73,
+        "count": 74,
         "note": ""
       },
       "dou": {
@@ -25,9 +25,9 @@
         "note": "Work.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Work.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
       },
       "robotaua": {
-        "status": "ok",
-        "count": 50,
-        "note": ""
+        "status": "blocked",
+        "count": 0,
+        "note": "Robota.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Robota.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
       },
       "custom_rss": {
         "status": "skipped",
@@ -36,15 +36,15 @@
       },
       "email_alerts": {
         "status": "ok",
-        "count": 66,
+        "count": 46,
         "note": ""
       }
     },
     "notifications": {
-      "attempted": 10,
+      "attempted": 1,
       "ntfy": {
         "status": "ok",
-        "sent": 10,
+        "sent": 1,
         "note": ""
       },
       "web_push": {
@@ -56,7 +56,7 @@
         "status": "disabled",
         "sent": 0
       },
-      "sent_total": 10
+      "sent_total": 1
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -127,6 +127,26 @@
   },
   "vacancies": [
     {
+      "id": "9d4ea10e160c8d03",
+      "source": "djinni",
+      "source_label": "Djinni",
+      "title": "QA Engineer, Junior+ / Middle",
+      "company": "Не вказано",
+      "url": "https://djinni.co/jobs/863316-qa-engineer-junior-middle",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Про проєкт Ми розробляємо WMS — систему керування складом, яка охоплює основні складські процеси: приймання, зберігання, переміщення, комплектацію та відвантаження товару, інвентаризацію й аналітику. Система має вебчастину і мобільний застосунок для терміналів збору даних (ТСД). Шукаємо QA-інженера, який тестуватиме новий функціонал разом із командою. Основ…",
+      "published_at": "2026-12-21T21:24:31Z",
+      "fetched_at": "2026-12-22T00:16:06Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": true
+    },
+    {
       "id": "75e5d3f2ff278b2c",
       "source": "dou",
       "source_label": "DOU",
@@ -145,7 +165,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "23ac052812aa0c38",
@@ -167,7 +187,7 @@
         "Manual",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "d0cfa3085a87c819",
@@ -188,7 +208,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "aff9d53a520ceeb1",
@@ -208,7 +228,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "811c0238f21cbc4e",
@@ -230,7 +250,7 @@
         "Manual",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "3bfb233d4e2c0db8",
@@ -252,7 +272,7 @@
         "Manual",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "502a9141a56b0333",
@@ -273,7 +293,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "5d7f2ecff83d4724",
@@ -293,7 +313,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "8f426ea33fe74980",
@@ -313,7 +333,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e08f9c91b1f7da87",
@@ -334,7 +354,7 @@
         "QA",
         "Web"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "af11bc93072eab3a",
@@ -354,7 +374,7 @@
       "matched_tags": [
         "QC"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b7a0155cdcd0acf4",
@@ -374,7 +394,7 @@
       "matched_tags": [
         "Тестувальник"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ea63a61a92f9057c",
@@ -396,7 +416,7 @@
         "Remote",
         "SaaS"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1b76b6370d684556",
@@ -417,7 +437,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a8c964592817dcef",
@@ -543,7 +563,7 @@
         "Manual",
         "Functional"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "24f8fa17502bf136",
@@ -1855,27 +1875,6 @@
       "match_score": 35,
       "matched_tags": [
         "QA"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "0fe2c33c13c409e6",
-      "source": "djinni",
-      "source_label": "Djinni",
-      "title": "Junior QA",
-      "company": "Не вказано",
-      "url": "https://djinni.co/jobs/827300-junior-qa",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "🚀 About Kilona.io At Kilona.io, we build high-quality, high-speed web and mobile AI applications. We partner with ambitious global startups to create cutting-edge products that are fast, scalable, and beautifully engineered. Right now, we’re looking for a Junior QA Engineer who is passionate about product quality, eager to grow in modern product development…",
-      "published_at": "2026-12-07T23:45:53Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 40,
-      "matched_tags": [
-        "QA",
-        "Web"
       ],
       "is_new": false
     }
