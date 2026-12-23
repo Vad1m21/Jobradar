@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-23T06:58:11Z",
+    "last_run": "2026-12-23T14:46:27Z",
     "is_demo": false,
-    "total_vacancies": 85,
-    "new_this_run": 0,
-    "fetched_raw": 198,
+    "total_vacancies": 89,
+    "new_this_run": 5,
+    "fetched_raw": 223,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 71,
+        "count": 70,
         "note": ""
       },
       "dou": {
@@ -36,13 +36,27 @@
       },
       "email_alerts": {
         "status": "ok",
-        "count": 52,
+        "count": 78,
         "note": ""
       }
     },
     "notifications": {
-      "status": "skipped",
-      "sent_total": 0
+      "attempted": 5,
+      "ntfy": {
+        "status": "ok",
+        "sent": 5,
+        "note": ""
+      },
+      "web_push": {
+        "status": "skipped",
+        "sent": 0,
+        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
+      },
+      "telegram": {
+        "status": "disabled",
+        "sent": 0
+      },
+      "sent_total": 5
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -112,6 +126,110 @@
     }
   },
   "vacancies": [
+    {
+      "id": "bb57846a8bb1b6a3",
+      "source": "dou",
+      "source_label": "DOU",
+      "title": "QA Engineer (Security team)",
+      "company": "Everstar",
+      "url": "https://jobs.dou.ua/companies/everstar/vacancies/383610",
+      "location": "Київ",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Ми — EVERSTAR, перша рекрутингова агенція в MilTech для тих, хто готовий створювати технологічне майбутнє. Але досить про нас, розказуємо про головну роль. Ця вакансія у R&D-команду, що розробляє та виробляє техніку й електронні рішення, які працюють на реальному полі бою, а не в красивих презентаціях для інвесторів. Компанія швидко масштабується, вибудовує…",
+      "published_at": "2026-12-23T12:56:58Z",
+      "fetched_at": "2026-12-23T14:46:19Z",
+      "match_score": 43,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "0671f9810e75a958",
+      "source": "djinni",
+      "source_label": "Djinni",
+      "title": "Middle tester",
+      "company": "Не вказано",
+      "url": "https://djinni.co/jobs/863551-middle-tester",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "DASH Financial Technologies is looking for a middle-level tester to perform functional testing of our ultra-low latency applications. Responsibilities: Manual testing of multiple backend applications (in Linux servers) which are used for routing orders from clients to US options and equity exchanges Routing applications are pure backend, written in C++, no…",
+      "published_at": "2026-12-23T12:40:34Z",
+      "fetched_at": "2026-12-23T14:46:19Z",
+      "match_score": 45,
+      "matched_tags": [
+        "Tester",
+        "Manual",
+        "Functional"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "6f723ac99680227f",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Junior Manual QA Engineer (Device)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company3235793/vacancy10937283",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-23T11:14:41Z",
+      "fetched_at": "2026-12-23T14:46:23Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "58bc761573a325f6",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Middle QA Automation Engineer (C# / .NET)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company713340/vacancy11446417",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-23T11:14:41Z",
+      "fetched_at": "2026-12-23T14:46:23Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "b4449cd5f85f77b3",
+      "source": "djinni",
+      "source_label": "Djinni",
+      "title": "Manual QA Engineer",
+      "company": "Не вказано",
+      "url": "https://djinni.co/jobs/863494-manual-qa-engineer",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "This is a fantastic opportunity to join a fast-growing company at the heart of the digital revolution. Our software product is revolutionising manufacturing through automation. We are trusted by global brands and work across sectors (mobility, consumer goods, machinery etc). We have a talented and ambitious team. We value integrity and are passionate about…",
+      "published_at": "2026-12-23T08:22:54Z",
+      "fetched_at": "2026-12-23T14:46:19Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": true
+    },
     {
       "id": "ef00bb3f696262e6",
       "source": "djinni",
@@ -1859,28 +1977,6 @@
       "match_score": 35,
       "matched_tags": [
         "QA"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "9889aa644f8f8958",
-      "source": "djinni",
-      "source_label": "Djinni",
-      "title": "Intern QA Engineer (Game)",
-      "company": "Не вказано",
-      "url": "https://djinni.co/jobs/806392-intern-qa-engineer-game",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "QATestLab is an international provider of independent testing services with 20+ years of experience delivering QA support across multiple industries — from eCommerce, banking, and healthcare to gaming, media, and telecom. Our service portfolio includes manual testing and test automation services for web, desktop, mobile, and cloud applications. We are looki…",
-      "published_at": "2026-12-09T12:24:42Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 45,
-      "matched_tags": [
-        "QA",
-        "Manual",
-        "Web"
       ],
       "is_new": false
     }
