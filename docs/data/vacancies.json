@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-23T14:46:27Z",
+    "last_run": "2026-12-23T20:29:50Z",
     "is_demo": false,
     "total_vacancies": 89,
-    "new_this_run": 5,
-    "fetched_raw": 223,
+    "new_this_run": 0,
+    "fetched_raw": 222,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 70,
+        "count": 69,
         "note": ""
       },
       "dou": {
@@ -41,22 +41,8 @@
       }
     },
     "notifications": {
-      "attempted": 5,
-      "ntfy": {
-        "status": "ok",
-        "sent": 5,
-        "note": ""
-      },
-      "web_push": {
-        "status": "skipped",
-        "sent": 0,
-        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
-      },
-      "telegram": {
-        "status": "disabled",
-        "sent": 0
-      },
-      "sent_total": 5
+      "status": "skipped",
+      "sent_total": 0
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -144,7 +130,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0671f9810e75a958",
@@ -166,7 +152,7 @@
         "Manual",
         "Functional"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "6f723ac99680227f",
@@ -187,7 +173,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "58bc761573a325f6",
@@ -207,7 +193,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "b4449cd5f85f77b3",
@@ -228,7 +214,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ef00bb3f696262e6",
