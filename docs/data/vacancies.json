@@ -2,11 +2,11 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-24T14:44:00Z",
+    "last_run": "2026-12-24T20:20:08Z",
     "is_demo": false,
-    "total_vacancies": 88,
-    "new_this_run": 4,
-    "fetched_raw": 214,
+    "total_vacancies": 90,
+    "new_this_run": 2,
+    "fetched_raw": 164,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
@@ -25,9 +25,9 @@
         "note": "Work.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Work.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
       },
       "robotaua": {
-        "status": "ok",
-        "count": 50,
-        "note": ""
+        "status": "blocked",
+        "count": 0,
+        "note": "Robota.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Robota.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
       },
       "custom_rss": {
         "status": "skipped",
@@ -41,11 +41,11 @@
       }
     },
     "notifications": {
-      "attempted": 4,
+      "attempted": 2,
       "ntfy": {
-        "status": "ok",
-        "sent": 4,
-        "note": ""
+        "status": "error",
+        "sent": 0,
+        "note": "429 Client Error: Too Many Requests for url: https://ntfy.sh/; 429 Client Error: Too Many Requests for url: https://ntfy.sh/"
       },
       "web_push": {
         "status": "skipped",
@@ -56,7 +56,7 @@
         "status": "disabled",
         "sent": 0
       },
-      "sent_total": 4
+      "sent_total": 0
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -127,6 +127,47 @@
   },
   "vacancies": [
     {
+      "id": "a1dbf12cc691301f",
+      "source": "dou",
+      "source_label": "DOU",
+      "title": "Strong Middle JS AQA Engineer",
+      "company": "StellarsTech",
+      "url": "https://jobs.dou.ua/companies/stellarstech/vacancies/383727",
+      "location": "за кордоном, віддалено",
+      "remote": true,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "StellarsTech, a fast-growing IT development agency, is excited to welcome a Strong Middle JS AQA Engineer to our talented team! About the Role: The role requires a strong focus on frontend testing as well as API testing of backend services. It involves ensuring high-quality user flows, validating UI behavior, and maintaining reliable automated coverage for…",
+      "published_at": "2026-12-24T16:13:32Z",
+      "fetched_at": "2026-12-24T20:20:02Z",
+      "match_score": 35,
+      "matched_tags": [
+        "Remote",
+        "API"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "d27b80c7189aca26",
+      "source": "dou",
+      "source_label": "DOU",
+      "title": "Тестувальник електронних виробів (виробничий відділ)",
+      "company": "Teletactica",
+      "url": "https://jobs.dou.ua/companies/teletactica/vacancies/363689",
+      "location": "Київ",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Teletactica — міжнародна технологічна компанія, яка розробляє системи зв’язку для безпілотних авіаційних комплексів (БПаК), та охоплює як рішення військового, так і подвійного призначення. Компанія визнана важливою для національної економіки у сфері оборонно-промислового комплексу України. Ми і надалі розширяємо команду та шукаємо Тестувальника електронних…",
+      "published_at": "2026-12-24T15:01:08Z",
+      "fetched_at": "2026-12-24T20:20:02Z",
+      "match_score": 43,
+      "matched_tags": [
+        "Тестувальник"
+      ],
+      "is_new": true
+    },
+    {
       "id": "995c650909a16869",
       "source": "dou",
       "source_label": "DOU",
@@ -145,7 +186,7 @@
         "QA",
         "Quality Assurance"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e5c1d91f32d4ee96",
@@ -166,7 +207,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "4171af1ec91d8ad1",
@@ -187,7 +228,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "de15cd635bd6e023",
@@ -269,7 +310,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "bb57846a8bb1b6a3",
