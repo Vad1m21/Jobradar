@@ -2,11 +2,11 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-25T14:49:46Z",
+    "last_run": "2026-12-25T20:27:46Z",
     "is_demo": false,
     "total_vacancies": 94,
-    "new_this_run": 7,
-    "fetched_raw": 258,
+    "new_this_run": 0,
+    "fetched_raw": 257,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
@@ -36,27 +36,13 @@
       },
       "email_alerts": {
         "status": "ok",
-        "count": 118,
+        "count": 117,
         "note": ""
       }
     },
     "notifications": {
-      "attempted": 7,
-      "ntfy": {
-        "status": "ok",
-        "sent": 7,
-        "note": ""
-      },
-      "web_push": {
-        "status": "skipped",
-        "sent": 0,
-        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
-      },
-      "telegram": {
-        "status": "disabled",
-        "sent": 0
-      },
-      "sent_total": 7
+      "status": "skipped",
+      "sent_total": 0
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -144,7 +130,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "0763fe1de46f819a",
@@ -164,7 +150,7 @@
       "matched_tags": [
         "QC"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "ffe4b8ed5a9af8ae",
@@ -184,7 +170,7 @@
       "matched_tags": [
         "Тестувальник"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "86e1c09372e91888",
@@ -204,7 +190,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "353278b96d3d9260",
@@ -224,7 +210,7 @@
       "matched_tags": [
         "Тестувальник"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "46ee7acffecc55d3",
@@ -244,7 +230,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "7d88dcc94e8fdcb4",
@@ -304,7 +290,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a1dbf12cc691301f",
