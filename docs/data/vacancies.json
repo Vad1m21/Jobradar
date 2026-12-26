@@ -2,11 +2,11 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-26T06:33:35Z",
+    "last_run": "2026-12-26T13:46:04Z",
     "is_demo": false,
-    "total_vacancies": 94,
-    "new_this_run": 0,
-    "fetched_raw": 257,
+    "total_vacancies": 95,
+    "new_this_run": 1,
+    "fetched_raw": 277,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
@@ -36,13 +36,27 @@
       },
       "email_alerts": {
         "status": "ok",
-        "count": 117,
+        "count": 137,
         "note": ""
       }
     },
     "notifications": {
-      "status": "skipped",
-      "sent_total": 0
+      "attempted": 1,
+      "ntfy": {
+        "status": "ok",
+        "sent": 1,
+        "note": ""
+      },
+      "web_push": {
+        "status": "skipped",
+        "sent": 0,
+        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
+      },
+      "telegram": {
+        "status": "disabled",
+        "sent": 0
+      },
+      "sent_total": 1
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -112,6 +126,27 @@
     }
   },
   "vacancies": [
+    {
+      "id": "17b0b6167b5a9100",
+      "source": "dou",
+      "source_label": "DOU",
+      "title": "Automation QA Engineer",
+      "company": "Weltrade",
+      "url": "https://jobs.dou.ua/companies/weltrade/vacancies/383740",
+      "location": "віддалено",
+      "remote": true,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "About us We are an international fintech company operating in the Forex and CFD industry. Founded in 2006, we have nearly 20 years of experience in the online trading market. Today, we are a team of 250+ professionals working across multiple markets. As we continue to grow, we are focused on developing our business and strengthening our position in the inte…",
+      "published_at": "2026-12-26T13:13:03Z",
+      "fetched_at": "2026-12-26T13:45:57Z",
+      "match_score": 45,
+      "matched_tags": [
+        "QA",
+        "Remote"
+      ],
+      "is_new": true
+    },
     {
       "id": "17ef605d214a2d27",
       "source": "robotaua",
