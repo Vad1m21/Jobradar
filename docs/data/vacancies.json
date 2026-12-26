@@ -2,11 +2,11 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-26T00:30:17Z",
+    "last_run": "2026-12-26T06:33:35Z",
     "is_demo": false,
     "total_vacancies": 94,
     "new_this_run": 0,
-    "fetched_raw": 207,
+    "fetched_raw": 257,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
@@ -25,9 +25,9 @@
         "note": "Work.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Work.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
       },
       "robotaua": {
-        "status": "blocked",
-        "count": 0,
-        "note": "Robota.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Robota.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
+        "status": "ok",
+        "count": 50,
+        "note": ""
       },
       "custom_rss": {
         "status": "skipped",
