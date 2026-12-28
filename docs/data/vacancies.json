@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-27T23:58:02Z",
+    "last_run": "2026-12-28T05:58:26Z",
     "is_demo": false,
     "total_vacancies": 96,
     "new_this_run": 0,
-    "fetched_raw": 276,
+    "fetched_raw": 272,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 63,
+        "count": 59,
         "note": ""
       },
       "dou": {
