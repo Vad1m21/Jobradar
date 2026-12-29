@@ -2,11 +2,11 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-29T00:44:39Z",
+    "last_run": "2026-12-29T07:45:24Z",
     "is_demo": false,
     "total_vacancies": 104,
-    "new_this_run": 3,
-    "fetched_raw": 198,
+    "new_this_run": 0,
+    "fetched_raw": 248,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
@@ -25,9 +25,9 @@
         "note": "Work.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Work.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
       },
       "robotaua": {
-        "status": "blocked",
-        "count": 0,
-        "note": "Robota.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Robota.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
+        "status": "ok",
+        "count": 50,
+        "note": ""
       },
       "custom_rss": {
         "status": "skipped",
@@ -41,22 +41,8 @@
       }
     },
     "notifications": {
-      "attempted": 3,
-      "ntfy": {
-        "status": "ok",
-        "sent": 3,
-        "note": ""
-      },
-      "web_push": {
-        "status": "skipped",
-        "sent": 0,
-        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
-      },
-      "telegram": {
-        "status": "disabled",
-        "sent": 0
-      },
-      "sent_total": 3
+      "status": "skipped",
+      "sent_total": 0
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -145,7 +131,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "54f989cc21d92ba0",
@@ -165,7 +151,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "e6adfd85b443631a",
@@ -186,7 +172,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "dba725d203788d19",
