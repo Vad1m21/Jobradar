@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-29T07:45:24Z",
+    "last_run": "2026-12-29T16:20:47Z",
     "is_demo": false,
-    "total_vacancies": 104,
-    "new_this_run": 0,
-    "fetched_raw": 248,
+    "total_vacancies": 112,
+    "new_this_run": 9,
+    "fetched_raw": 262,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 61,
+        "count": 64,
         "note": ""
       },
       "dou": {
@@ -36,13 +36,27 @@
       },
       "email_alerts": {
         "status": "ok",
-        "count": 112,
+        "count": 123,
         "note": ""
       }
     },
     "notifications": {
-      "status": "skipped",
-      "sent_total": 0
+      "attempted": 9,
+      "ntfy": {
+        "status": "ok",
+        "sent": 9,
+        "note": ""
+      },
+      "web_push": {
+        "status": "skipped",
+        "sent": 0,
+        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
+      },
+      "telegram": {
+        "status": "disabled",
+        "sent": 0
+      },
+      "sent_total": 9
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -112,6 +126,276 @@
     }
   },
   "vacancies": [
+    {
+      "id": "36c30fa01f12ed68",
+      "source": "djinni",
+      "source_label": "Djinni",
+      "title": "QA Manual (Hardware)",
+      "company": "Не вказано",
+      "url": "https://djinni.co/jobs/849405-qa-manual-hardware",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Ми шукаємо Manual QA , який забезпечить бездоганну якість та дотримання стандартів у розробці наших високотехнологічних пристроїв. У цій ролі ви відповідатимете за повний цикл перевірки й тестування — від аналізу вимог до комплектуючих і роботи з вимірювальним обладнанням до створення тестової документації, ведення баг-репортів та взаємодії з R&D командою…",
+      "published_at": "2026-12-29T15:41:03Z",
+      "fetched_at": "2026-12-29T16:20:39Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "995db0765f3564f0",
+      "source": "dou",
+      "source_label": "DOU",
+      "title": "Hardware QA Engineer (Manual)",
+      "company": "Association of Ukrainian Defense Manufacturers",
+      "url": "https://jobs.dou.ua/companies/association-of-ukrainian-defense-manufacturers/vacancies/374037",
+      "location": "Київ",
+      "remote": false,
+      "salary": "$2000–3000",
+      "salary_usd": 3000,
+      "summary": "Ми розширюємо команду і шукаємо Hardware QA Engineer (Manual) , здатного забезпечувати бездоганну якість, надійність та стабільність наших високотехнологічних пристроїв. Якщо ви володієте високою точністю, розумієте фізику процесів, вмієте працювати з вимірювальним обладнанням та прагнете доводити кожен продукт до ідеалу — ця роль для вас. Ваш фокус уваги…",
+      "published_at": "2026-12-29T15:37:56Z",
+      "fetched_at": "2026-12-29T16:20:39Z",
+      "match_score": 57,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "75abbadafd80be7e",
+      "source": "djinni",
+      "source_label": "Djinni",
+      "title": "QA Engineer Internship",
+      "company": "Не вказано",
+      "url": "https://djinni.co/jobs/863882-qa-engineer-internship",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Dear candidates, please note: 🎓 This internship is specifically designed for those looking for their first job in QA. Unfortunately, we are unable to offer conditions that would meet the expectations of more experienced professionals at this time. Thank you for your understanding! We are opening applications for our QA Engineer Internship Program for those…",
+      "published_at": "2026-12-29T15:06:55Z",
+      "fetched_at": "2026-12-29T16:20:39Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "a847ce2c627c68b0",
+      "source": "djinni",
+      "source_label": "Djinni",
+      "title": "Intern QA Game Engineer",
+      "company": "Не вказано",
+      "url": "https://djinni.co/jobs/812748-intern-qa-game-engineer",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "JetArt Games – сучасна продуктова компанія у сфері GameDev, що створює інноваційні ігрові рішення. Intern QA Game Engineer - стань частиною команди, що робить реальний продукт Ми шукаємо того, хто хоче з першого дня працювати з живим продуктом, отримати наставника зі старшого інженера і через 3 місяці вийти з реальним кейсом у портфоліо. Що ми очікуємо від…",
+      "published_at": "2026-12-29T13:29:03Z",
+      "fetched_at": "2026-12-29T16:20:39Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "e3a842cfebd38a55",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Middle QA Engineer (Remote)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company16575718/vacancy11237994",
+      "location": "Remote",
+      "remote": true,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-29T13:13:55Z",
+      "fetched_at": "2026-12-19T20:27:35Z",
+      "match_score": 45,
+      "matched_tags": [
+        "QA",
+        "Remote"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "6f723ac99680227f",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Junior Manual QA Engineer (Device)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company3235793/vacancy10937283",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-29T13:13:55Z",
+      "fetched_at": "2026-12-23T14:46:23Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "9583c8aa245bf7f0",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "«QA Engineer (Manual + AI)»",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company0/vacancy11391040",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-29T13:13:55Z",
+      "fetched_at": "2026-12-29T16:20:41Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "88814db2d7cf19a3",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Middle QA Engineer (Manual)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company966/vacancy11449613",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-29T13:13:55Z",
+      "fetched_at": "2026-12-29T16:20:41Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "de9db54fa8326d7c",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Manual QA Engineer / Тестувальник",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company1188260/vacancy11220982",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-29T13:13:55Z",
+      "fetched_at": "2026-12-29T16:20:41Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "81a75296704665af",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Тестувальник ПО (з реальним досвідом)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company463204/vacancy9721452",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-29T13:13:55Z",
+      "fetched_at": "2026-12-19T20:27:35Z",
+      "match_score": 35,
+      "matched_tags": [
+        "Тестувальник"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "b1aa65bd3895aba9",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Intern QA Engineer (Game)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company1107888/vacancy11435771",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-29T13:13:55Z",
+      "fetched_at": "2026-12-19T20:27:35Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "5a57ee127f2e693a",
+      "source": "dou",
+      "source_label": "DOU",
+      "title": "Senior Automation QA Engineer (Python)",
+      "company": "JATAPP",
+      "url": "https://jobs.dou.ua/companies/jatapp/vacancies/383861",
+      "location": "віддалено",
+      "remote": true,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Ми — мультипродуктова IT-компанія JATAPP . Створюємо застосунки для кращого та простішого життя. Працюємо лише з білими нішами у сферах лайфстайлу, бізнесу, AI, кібербезпеки та освіти. Маємо диверсифікований портфель з 20+ застосунків із середнім рейтингом 4.7 в App Store та Google Play , якими користуються 250+ мільйонів людей по всьому світу Сьогодні нас…",
+      "published_at": "2026-12-29T11:18:56Z",
+      "fetched_at": "2026-12-29T16:20:39Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA",
+        "Remote"
+      ],
+      "is_new": true
+    },
+    {
+      "id": "3dacfb5baaae589a",
+      "source": "dou",
+      "source_label": "DOU",
+      "title": "Automation QA Engineer (Playwright + ТypeScript)",
+      "company": "IT Hoot",
+      "url": "https://jobs.dou.ua/companies/ithoot/vacancies/383860",
+      "location": "Хмельницький, віддалено",
+      "remote": true,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "IT Hoot — продуктова ІТ-компанія, яка також надає послуги аутсорс-розробки. Шукаємо: Automation QA Engineer на проєкт нашого клієнта. Ви визначатимете, що і в якому порядку автоматизувати, розвиватимете E2E-тести та з нуля побудуєте API-автотести. Що потрібно робити: Визначати стратегію автоматизації та пріоритети за ризиками для бізнесу. Розвивати E2E-тест…",
+      "published_at": "2026-12-29T11:09:24Z",
+      "fetched_at": "2026-12-29T16:20:39Z",
+      "match_score": 50,
+      "matched_tags": [
+        "QA",
+        "Remote",
+        "API"
+      ],
+      "is_new": true
+    },
     {
       "id": "c7166f2b42d2ee0a",
       "source": "dou",
@@ -267,7 +551,7 @@
       "remote": false,
       "salary": "",
       "salary_usd": null,
-      "summary": "About the role Our Transformation team builds automations, integrations, AI agents and reports for payments and compliance operations. Some of these systems handle processes involving client money or regulatory obligations. As the team’s QA Engineer, you’ll independently test each release and give a clear go/no-go recommendation supported by evidence. We’re…",
+      "summary": "About the role Privat 3 Money (P3M) is hiring a part-time QA Engineer for its Transformation team. P3 Alpha is supporting P3M with recruitment for this role. P3M’s Transformation team builds automations, integrations, AI agents and reports for payments and compliance operations. Some of these systems support processes involving client money or regulatory ob…",
       "published_at": "2026-12-28T10:08:48Z",
       "fetched_at": "2026-12-28T16:18:11Z",
       "match_score": 35,
@@ -401,6 +685,47 @@
       "is_new": false
     },
     {
+      "id": "a97f3ae585b25544",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Manual QA Engineer (Junior), Тестувальник ERP програмного забезпечення",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company0/vacancy10842951",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-27T11:13:09Z",
+      "fetched_at": "2026-12-20T14:45:40Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "730c2f4a2c6f723b",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Strong Junior QA Engineer",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company370714/vacancy11440826",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-27T11:13:09Z",
+      "fetched_at": "2026-12-20T14:45:40Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": false
+    },
+    {
       "id": "5de0455c869aaadd",
       "source": "robotaua",
       "source_label": "Robota.ua",
@@ -458,6 +783,129 @@
       "matched_tags": [
         "QA",
         "Remote"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "24f8fa17502bf136",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "QA Engineer (Manual + AI)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company923593/vacancy11391040",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-26T11:10:23Z",
+      "fetched_at": "2026-12-19T20:27:32Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "4acd53d9337de29c",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "QA Engineer (RnD)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company14223526/vacancy11396943",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-26T11:10:23Z",
+      "fetched_at": "2026-12-19T20:27:32Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "58bc761573a325f6",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Middle QA Automation Engineer (C# / .NET)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company713340/vacancy11446417",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-26T11:10:23Z",
+      "fetched_at": "2026-12-23T14:46:23Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "76cd16c3bd538571",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Middle Penetration Tester - Internal",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company9602514/vacancy11427859",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-26T11:10:23Z",
+      "fetched_at": "2026-12-19T20:27:35Z",
+      "match_score": 35,
+      "matched_tags": [
+        "Tester"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "9ac0e0b493eac824",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Middle QA/QC Engineer (hardware + software)",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company14850244/vacancy11426753",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-26T11:10:23Z",
+      "fetched_at": "2026-12-19T20:27:32Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA",
+        "QC"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "9c5c40542e9a6a97",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Senior Manual QA",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company1372987/vacancy11399026",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-26T11:10:23Z",
+      "fetched_at": "2026-12-19T20:27:32Z",
+      "match_score": 34,
+      "matched_tags": [
+        "QA",
+        "Manual"
       ],
       "is_new": false
     },
@@ -562,88 +1010,6 @@
       "is_new": false
     },
     {
-      "id": "46ee7acffecc55d3",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Інженер з тестування електроніки (Embedded QA) (Senior / Middle)",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company15469395/vacancy11399640",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T13:01:57Z",
-      "fetched_at": "2026-12-25T14:49:43Z",
-      "match_score": 25,
-      "matched_tags": [
-        "QA"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "a97f3ae585b25544",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Manual QA Engineer (Junior), Тестувальник ERP програмного забезпечення",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company0/vacancy10842951",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:13:16Z",
-      "fetched_at": "2026-12-20T14:45:40Z",
-      "match_score": 44,
-      "matched_tags": [
-        "QA",
-        "Manual"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "730c2f4a2c6f723b",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Strong Junior QA Engineer",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company370714/vacancy11440826",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:13:16Z",
-      "fetched_at": "2026-12-20T14:45:40Z",
-      "match_score": 35,
-      "matched_tags": [
-        "QA"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "24f8fa17502bf136",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "QA Engineer (Manual + AI)",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company923593/vacancy11391040",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
-      "fetched_at": "2026-12-19T20:27:32Z",
-      "match_score": 44,
-      "matched_tags": [
-        "QA",
-        "Manual"
-      ],
-      "is_new": false
-    },
-    {
       "id": "7d88dcc94e8fdcb4",
       "source": "robotaua",
       "source_label": "Robota.ua",
@@ -655,7 +1021,7 @@
       "salary": "",
       "salary_usd": null,
       "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
+      "published_at": "2026-12-25T13:01:57Z",
       "fetched_at": "2026-12-19T20:27:32Z",
       "match_score": 35,
       "matched_tags": [
@@ -675,31 +1041,11 @@
       "salary": "",
       "salary_usd": null,
       "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
+      "published_at": "2026-12-25T13:01:57Z",
       "fetched_at": "2026-12-19T20:27:32Z",
       "match_score": 35,
       "matched_tags": [
         "Тестувальник"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "4acd53d9337de29c",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "QA Engineer (RnD)",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company14223526/vacancy11396943",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
-      "fetched_at": "2026-12-19T20:27:32Z",
-      "match_score": 35,
-      "matched_tags": [
-        "QA"
       ],
       "is_new": false
     },
@@ -715,51 +1061,11 @@
       "salary": "",
       "salary_usd": null,
       "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
+      "published_at": "2026-12-25T13:01:57Z",
       "fetched_at": "2026-12-19T20:27:32Z",
       "match_score": 35,
       "matched_tags": [
         "QA"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "58bc761573a325f6",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Middle QA Automation Engineer (C# / .NET)",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company713340/vacancy11446417",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
-      "fetched_at": "2026-12-23T14:46:23Z",
-      "match_score": 35,
-      "matched_tags": [
-        "QA"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "76cd16c3bd538571",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Middle Penetration Tester - Internal",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company9602514/vacancy11427859",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
-      "fetched_at": "2026-12-19T20:27:35Z",
-      "match_score": 35,
-      "matched_tags": [
-        "Tester"
       ],
       "is_new": false
     },
@@ -775,7 +1081,7 @@
       "salary": "",
       "salary_usd": null,
       "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
+      "published_at": "2026-12-25T13:01:57Z",
       "fetched_at": "2026-12-22T14:54:38Z",
       "match_score": 35,
       "matched_tags": [
@@ -795,7 +1101,7 @@
       "salary": "",
       "salary_usd": null,
       "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
+      "published_at": "2026-12-25T13:01:57Z",
       "fetched_at": "2026-12-19T20:27:32Z",
       "match_score": 35,
       "matched_tags": [
@@ -804,44 +1110,22 @@
       "is_new": false
     },
     {
-      "id": "9ac0e0b493eac824",
+      "id": "46ee7acffecc55d3",
       "source": "robotaua",
       "source_label": "Robota.ua",
-      "title": "Middle QA/QC Engineer (hardware + software)",
+      "title": "Інженер з тестування електроніки (Embedded QA) (Senior / Middle)",
       "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company14850244/vacancy11426753",
+      "url": "https://robota.ua/company15469395/vacancy11399640",
       "location": "Україна",
       "remote": false,
       "salary": "",
       "salary_usd": null,
       "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
-      "fetched_at": "2026-12-19T20:27:32Z",
-      "match_score": 35,
+      "published_at": "2026-12-25T13:01:57Z",
+      "fetched_at": "2026-12-25T14:49:43Z",
+      "match_score": 25,
       "matched_tags": [
-        "QA",
-        "QC"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "9c5c40542e9a6a97",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Senior Manual QA",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company1372987/vacancy11399026",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-25T11:04:52Z",
-      "fetched_at": "2026-12-19T20:27:32Z",
-      "match_score": 34,
-      "matched_tags": [
-        "QA",
-        "Manual"
+        "QA"
       ],
       "is_new": false
     },
@@ -1090,27 +1374,6 @@
         "Tester",
         "Manual",
         "Functional"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "6f723ac99680227f",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Junior Manual QA Engineer (Device)",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company3235793/vacancy10937283",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-23T11:14:41Z",
-      "fetched_at": "2026-12-23T14:46:23Z",
-      "match_score": 44,
-      "matched_tags": [
-        "QA",
-        "Manual"
       ],
       "is_new": false
     },
@@ -1851,27 +2114,6 @@
       "is_new": false
     },
     {
-      "id": "e3a842cfebd38a55",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Middle QA Engineer (Remote)",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company16575718/vacancy11237994",
-      "location": "Remote",
-      "remote": true,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-17T14:59:46Z",
-      "fetched_at": "2026-12-19T20:27:35Z",
-      "match_score": 45,
-      "matched_tags": [
-        "QA",
-        "Remote"
-      ],
-      "is_new": false
-    },
-    {
       "id": "798aaf3d88c15aa5",
       "source": "robotaua",
       "source_label": "Robota.ua",
@@ -1935,26 +2177,6 @@
       "is_new": false
     },
     {
-      "id": "81a75296704665af",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Тестувальник ПО (з реальним досвідом)",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company463204/vacancy9721452",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-17T14:59:46Z",
-      "fetched_at": "2026-12-19T20:27:35Z",
-      "match_score": 35,
-      "matched_tags": [
-        "Тестувальник"
-      ],
-      "is_new": false
-    },
-    {
       "id": "ff1b44d8644f30f3",
       "source": "robotaua",
       "source_label": "Robota.ua",
@@ -1972,26 +2194,6 @@
       "matched_tags": [
         "QA",
         "Тестировщик"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "b1aa65bd3895aba9",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Intern QA Engineer (Game)",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company1107888/vacancy11435771",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-17T14:59:46Z",
-      "fetched_at": "2026-12-19T20:27:35Z",
-      "match_score": 35,
-      "matched_tags": [
-        "QA"
       ],
       "is_new": false
     },
@@ -2243,27 +2445,6 @@
         "Web",
         "SQL",
         "API"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "647c7b63a80cc7bb",
-      "source": "djinni",
-      "source_label": "Djinni",
-      "title": "Junior QA Engineer",
-      "company": "Не вказано",
-      "url": "https://djinni.co/jobs/830480-junior-qa-engineer",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "PLEASE NOTE that we are searching for candidates who are located in Lviv and are able to visit office in Lviv. About us: EveryMatrix is a leading B2B SaaS provider delivering iGaming software, content and services. We provide casino, sports betting, platform and payments, and affiliate management to 200 customers worldwide. But that’s not all! We’re not jus…",
-      "published_at": "2026-12-15T08:47:16Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 40,
-      "matched_tags": [
-        "QA",
-        "SaaS"
       ],
       "is_new": false
     }
