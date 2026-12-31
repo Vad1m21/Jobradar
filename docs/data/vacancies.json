@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-31T12:01:40Z",
+    "last_run": "2026-12-31T19:53:49Z",
     "is_demo": false,
-    "total_vacancies": 113,
-    "new_this_run": 4,
-    "fetched_raw": 239,
+    "total_vacancies": 105,
+    "new_this_run": 0,
+    "fetched_raw": 238,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 58,
+        "count": 57,
         "note": ""
       },
       "dou": {
@@ -41,22 +41,8 @@
       }
     },
     "notifications": {
-      "attempted": 4,
-      "ntfy": {
-        "status": "ok",
-        "sent": 4,
-        "note": ""
-      },
-      "web_push": {
-        "status": "skipped",
-        "sent": 0,
-        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
-      },
-      "telegram": {
-        "status": "disabled",
-        "sent": 0
-      },
-      "sent_total": 4
+      "status": "skipped",
+      "sent_total": 0
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -145,7 +131,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a4b851f4d077550b",
@@ -187,7 +173,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "a117547463f4443c",
@@ -207,7 +193,7 @@
       "matched_tags": [
         "QA"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "f31041824d6f6d17",
@@ -228,7 +214,7 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "1522e4e6fb30fc83",
@@ -2295,173 +2281,6 @@
       "matched_tags": [
         "QA",
         "Remote"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "150fa4082c0db53b",
-      "source": "dou",
-      "source_label": "DOU",
-      "title": "QA Engineer (RnD/D)",
-      "company": "Everstar",
-      "url": "https://jobs.dou.ua/companies/everstar/vacancies/383212",
-      "location": "Київ",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Ми — EVERSTAR, перша рекрутингова агенція в MilTech для тих, хто готовий створювати технологічне майбутнє. Але досить про нас, розказуємо про роль. Це роль в R&D-команді, де інженери різних напрямів разом створюють і вдосконалюють продукти, що вже довели свою ефективність у сотнях тисяч місій. Команда розширюється та шукає QA Engineer , який/яка долучиться…",
-      "published_at": "2026-12-17T17:03:16Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 43,
-      "matched_tags": [
-        "QA"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "5a9338d363ea1542",
-      "source": "djinni",
-      "source_label": "Djinni",
-      "title": "Manual QA Engineer",
-      "company": "Не вказано",
-      "url": "https://djinni.co/jobs/862941-manual-qa-engineer",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Для наших партнерів шукаємо QA-інженера, який допоможе команді визначати, чи готова нова версія ПЗ до приймання. Ви перевірятимете функціонал за погодженими вимогами, знаходитимете дефекти й пропущені сценарії та даватимете команді рекомендацію щодо готовності версії. Для цієї ролі потрібен досвід ручного тестування. Досвід автоматизації буде перевагою. Що…",
-      "published_at": "2026-12-17T15:38:19Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 44,
-      "matched_tags": [
-        "QA",
-        "Manual"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "9a9ecab44223abb7",
-      "source": "dou",
-      "source_label": "DOU",
-      "title": "Automation QA Engineer (JS",
-      "company": "Не вказано",
-      "url": "https://jobs.dou.ua/companies/qatestlab/vacancies/383195",
-      "location": ".NET/C#) в QATestLab, віддалено",
-      "remote": true,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "QATestLab is an international provider of independent testing services with 20+ years of experience delivering QA support across multiple industries — from eCommerce, banking, and healthcare to game, media, and telecom. Our service portfolio includes manual testing and test automation services for web, desktop, mobile, and cloud applications. We are current…",
-      "published_at": "2026-12-17T15:11:01Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 55,
-      "matched_tags": [
-        "QA",
-        "Remote",
-        "Manual",
-        "Web"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "798aaf3d88c15aa5",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "«Manual QA Engineer / Тестувальник»",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company0/vacancy11220982",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-17T14:59:46Z",
-      "fetched_at": "2026-12-19T20:27:35Z",
-      "match_score": 44,
-      "matched_tags": [
-        "QA",
-        "Manual"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "00cd6b3fbb1a9c06",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "QA Engineer (Web & Mobile)",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company11890863/vacancy11411807",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-17T14:59:46Z",
-      "fetched_at": "2026-12-19T20:27:35Z",
-      "match_score": 44,
-      "matched_tags": [
-        "QA",
-        "Web"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "ff1b44d8644f30f3",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Тестировщик ПО (QA Automation)",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company463204/vacancy8658580",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-17T14:59:46Z",
-      "fetched_at": "2026-12-19T20:27:35Z",
-      "match_score": 35,
-      "matched_tags": [
-        "QA",
-        "Тестировщик"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "e05413acc71d50d4",
-      "source": "dou",
-      "source_label": "DOU",
-      "title": "Embedded QA Engineer",
-      "company": "D1",
-      "url": "https://jobs.dou.ua/companies/d1/vacancies/383164",
-      "location": "Київ",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Ми — Українська компанія, розробляємо та виробляємо радіолектронні спецзасоби, що наближають перемогу. Повний цикл виробництва, сильне R&D, масштабованість та робочі продукти, що проходять бойові тестування і використовуються багатьма підрозділами. Наша місія — забезпечити перевагу України на полі бою, шляхом створення технологічних засобів і рішень. У зв’я…",
-      "published_at": "2026-12-17T12:30:28Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 43,
-      "matched_tags": [
-        "QA"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "2dd9541bddbdff0b",
-      "source": "dou",
-      "source_label": "DOU",
-      "title": "Senior QA Engineer (Server)",
-      "company": "Ajax Systems",
-      "url": "https://jobs.dou.ua/companies/ajax-systems/vacancies/383163",
-      "location": "Київ",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Ajax Systems — міжнародна технологічна компанія і найбільший у Європі виробник охоронних систем. Команда продуктової розробки шукає Senior QA Engineer, який підключиться до тестування back-end частини екосистеми Ajax. Наші продукти працюють на мікросервісній архітектурі та обробляють дані з мільйонів пристроїв у реальному часі, тож якість back-end напряму в…",
-      "published_at": "2026-12-17T12:28:06Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 33,
-      "matched_tags": [
-        "QA"
       ],
       "is_new": false
     }
