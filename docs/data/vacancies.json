@@ -2,11 +2,11 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2027-01-01T01:18:10Z",
+    "last_run": "2027-01-01T08:49:43Z",
     "is_demo": false,
     "total_vacancies": 106,
     "new_this_run": 1,
-    "fetched_raw": 233,
+    "fetched_raw": 228,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
@@ -36,7 +36,7 @@
       },
       "email_alerts": {
         "status": "ok",
-        "count": 106,
+        "count": 101,
         "note": ""
       }
     },
@@ -127,6 +127,26 @@
   },
   "vacancies": [
     {
+      "id": "5a9266ae8859889d",
+      "source": "linkedin",
+      "source_label": "LinkedIn",
+      "title": "Middle QA engineer (CI team) for Harmonic Broadband division IRC309861 в GlobalLogic",
+      "company": "LinkedIn Alert",
+      "url": "https://www.linkedin.com/jobs/view/4499375600",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення LinkedIn Job Alerts",
+      "published_at": "2027-01-01T06:31:54Z",
+      "fetched_at": "2027-01-01T08:49:39Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": true
+    },
+    {
       "id": "550d50430bd0d4d9",
       "source": "robotaua",
       "source_label": "Robota.ua",
@@ -145,7 +165,48 @@
         "QA",
         "Remote"
       ],
-      "is_new": true
+      "is_new": false
+    },
+    {
+      "id": "a97f3ae585b25544",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Manual QA Engineer (Junior), Тестувальник ERP програмного забезпечення",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company0/vacancy10842951",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-31T11:11:15Z",
+      "fetched_at": "2026-12-20T14:45:40Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": false
+    },
+    {
+      "id": "730c2f4a2c6f723b",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "Strong Junior QA Engineer",
+      "company": "Robota.ua Alert",
+      "url": "https://robota.ua/company370714/vacancy11440826",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Із офіційного email-сповіщення Robota.ua",
+      "published_at": "2026-12-31T11:11:15Z",
+      "fetched_at": "2026-12-20T14:45:40Z",
+      "match_score": 35,
+      "matched_tags": [
+        "QA"
+      ],
+      "is_new": false
     },
     {
       "id": "b9c1d2c9f1d0decc",
@@ -888,47 +949,6 @@
       "is_new": false
     },
     {
-      "id": "a97f3ae585b25544",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Manual QA Engineer (Junior), Тестувальник ERP програмного забезпечення",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company0/vacancy10842951",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-29T11:12:40Z",
-      "fetched_at": "2026-12-20T14:45:40Z",
-      "match_score": 44,
-      "matched_tags": [
-        "QA",
-        "Manual"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "730c2f4a2c6f723b",
-      "source": "robotaua",
-      "source_label": "Robota.ua",
-      "title": "Strong Junior QA Engineer",
-      "company": "Robota.ua Alert",
-      "url": "https://robota.ua/company370714/vacancy11440826",
-      "location": "Україна",
-      "remote": false,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "Із офіційного email-сповіщення Robota.ua",
-      "published_at": "2026-12-29T11:12:40Z",
-      "fetched_at": "2026-12-20T14:45:40Z",
-      "match_score": 35,
-      "matched_tags": [
-        "QA"
-      ],
-      "is_new": false
-    },
-    {
       "id": "3dacfb5baaae589a",
       "source": "dou",
       "source_label": "DOU",
@@ -1024,7 +1044,7 @@
       "salary": "",
       "salary_usd": null,
       "summary": "Ajax Systems — міжнародна технологічна компанія і найбільший у Європі виробник охоронних систем. За відеонапрям у Ajax відповідає окрема R&D-команда — Video Management System (VMS). VMS — це платформа, яка є фундаментом для всієї екосистеми відео-девайсів Ajax, сворюючи інфраструктуру для передачі, зберігання та аналізу відео. Команда вирішує справді масшта…",
-      "published_at": "2026-12-28T14:59:56Z",
+      "published_at": "2026-12-28T14:59:57Z",
       "fetched_at": "2026-12-28T16:18:11Z",
       "match_score": 43,
       "matched_tags": [
@@ -1064,7 +1084,7 @@
       "salary": "",
       "salary_usd": null,
       "summary": "Ajax Systems — міжнародна технологічна компанія і найбільший у Європі виробник охоронних систем. Ми шукаємо нового гравця до підрозділу тестування на позицію Manual Qa Engineer (Server), який підключиться до тестування back-end частини екосистеми Ajax. Наші продукти працюють на мікросервісній архітектурі та обробляють дані з мільйонів пристроїв у реальному…",
-      "published_at": "2026-12-28T12:38:14Z",
+      "published_at": "2026-12-28T12:38:15Z",
       "fetched_at": "2026-12-28T16:18:11Z",
       "match_score": 52,
       "matched_tags": [
@@ -1167,7 +1187,7 @@
       "salary": "",
       "salary_usd": null,
       "summary": "Український проєкт, що працює задля Перемоги, здійснює діяльність у форматі Конструкторського Бюро для розробки та виробництва дослідних зразків техніки та комплектуючих. Ми вдихаємо життя в теоретичні концепти поля битви завтрашнього дня, та працюємо над тим, щоб забезпечити перевагу Збройних Сил України технологічно вже сьогодні. Через розширення, шукаємо…",
-      "published_at": "2026-12-28T09:56:01Z",
+      "published_at": "2026-12-28T09:56:02Z",
       "fetched_at": "2026-12-28T16:18:11Z",
       "match_score": 43,
       "matched_tags": [
@@ -1208,7 +1228,7 @@
       "salary": "",
       "salary_usd": null,
       "summary": "Привіт! Ми — Honeytech , мультипродуктова IT-компанія, яка створює digital entertainment продукти та розвиває власні платформи у сфері вебкоміксів та аніме для глобальної аудиторії. Наші результати: № 1 у своїй ніші на ринках Tier-1 26М+ юзерів користуються нашим продуктом 1.5M+ прочитаних епізодів на день Шукаємо в команду Junior General QA , який/яка допо…",
-      "published_at": "2026-12-28T09:27:11Z",
+      "published_at": "2026-12-28T09:27:12Z",
       "fetched_at": "2026-12-28T16:18:11Z",
       "match_score": 53,
       "matched_tags": [
@@ -1229,7 +1249,7 @@
       "salary": "",
       "salary_usd": null,
       "summary": "Our Customer: A global pharmaceutical company building an enterprise data and analytics platform on Azure Databricks with Power BI as the reporting layer. The QA function covers data pipelines, analytical reports, and AI/GenAI solutions delivered across global business domains. Your Tasks: Define and own the overall test strategy for Azure Databricks initia…",
-      "published_at": "2026-12-28T07:36:36Z",
+      "published_at": "2026-12-28T07:36:37Z",
       "fetched_at": "2026-12-28T16:18:11Z",
       "match_score": 45,
       "matched_tags": [
@@ -2295,27 +2315,6 @@
       "match_score": 43,
       "matched_tags": [
         "QA"
-      ],
-      "is_new": false
-    },
-    {
-      "id": "542cd0df5dd96ea9",
-      "source": "dou",
-      "source_label": "DOU",
-      "title": "Middle Automation QA Engineer",
-      "company": "Edvantis",
-      "url": "https://jobs.dou.ua/companies/edvantis/vacancies/380222",
-      "location": "Львів, Ряшів (Польща), віддалено",
-      "remote": true,
-      "salary": "",
-      "salary_usd": null,
-      "summary": "We are looking for a Middle Automation QA Engineer to help ensure the quality of our payment platform. You will play a key role in the Oracle-to-Oracle Cloud migration, test the payment APIs, and build automation for reliable releases. You will join a team working on a payment platform. A key initiative is migrating the platform’s Oracle database to Oracle…",
-      "published_at": "2026-12-18T08:23:05Z",
-      "fetched_at": "2026-12-19T17:30:58Z",
-      "match_score": 45,
-      "matched_tags": [
-        "QA",
-        "Remote"
       ],
       "is_new": false
     }
