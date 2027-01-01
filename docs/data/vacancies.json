@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2027-01-01T17:13:23Z",
+    "last_run": "2027-01-01T22:48:46Z",
     "is_demo": false,
-    "total_vacancies": 102,
-    "new_this_run": 0,
-    "fetched_raw": 217,
+    "total_vacancies": 103,
+    "new_this_run": 1,
+    "fetched_raw": 168,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 52,
+        "count": 53,
         "note": ""
       },
       "dou": {
@@ -25,9 +25,9 @@
         "note": "Work.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Work.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
       },
       "robotaua": {
-        "status": "ok",
-        "count": 50,
-        "note": ""
+        "status": "blocked",
+        "count": 0,
+        "note": "Robota.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Robota.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
       },
       "custom_rss": {
         "status": "skipped",
@@ -41,8 +41,22 @@
       }
     },
     "notifications": {
-      "status": "skipped",
-      "sent_total": 0
+      "attempted": 1,
+      "ntfy": {
+        "status": "ok",
+        "sent": 1,
+        "note": ""
+      },
+      "web_push": {
+        "status": "skipped",
+        "sent": 0,
+        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
+      },
+      "telegram": {
+        "status": "disabled",
+        "sent": 0
+      },
+      "sent_total": 1
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -112,6 +126,27 @@
     }
   },
   "vacancies": [
+    {
+      "id": "9fb97bebddbf8d70",
+      "source": "djinni",
+      "source_label": "Djinni",
+      "title": "Manual QA Engineer (US working hours, strong spoken English)",
+      "company": "Не вказано",
+      "url": "https://djinni.co/jobs/860300-manual-qa-engineer-us-working-hours-strong-sp",
+      "location": "Україна",
+      "remote": false,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Хелоу, люба спільното \\0/ Ми продовжуємо комплектувати улюблену US Big Pharma нашими спеціалістами. Для тих, хто не в курсі – всі наші ролі чимось цікаві. Цього разу шукаємо двох сильних мануальних QA, яким подобається тестувати руками, в американську агенцію, що робить сайти та промо ассети про ліки для лікарів. Тестувати треба імейли, лендинги та веб-білд…",
+      "published_at": "2027-01-01T17:19:12Z",
+      "fetched_at": "2027-01-01T22:48:41Z",
+      "match_score": 44,
+      "matched_tags": [
+        "QA",
+        "Manual"
+      ],
+      "is_new": true
+    },
     {
       "id": "64a7c4abd21b689c",
       "source": "robotaua",
