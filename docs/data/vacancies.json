@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2026-12-31T19:53:49Z",
+    "last_run": "2027-01-01T01:18:10Z",
     "is_demo": false,
-    "total_vacancies": 105,
-    "new_this_run": 0,
-    "fetched_raw": 238,
+    "total_vacancies": 106,
+    "new_this_run": 1,
+    "fetched_raw": 233,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 57,
+        "count": 52,
         "note": ""
       },
       "dou": {
@@ -41,8 +41,22 @@
       }
     },
     "notifications": {
-      "status": "skipped",
-      "sent_total": 0
+      "attempted": 1,
+      "ntfy": {
+        "status": "ok",
+        "sent": 1,
+        "note": ""
+      },
+      "web_push": {
+        "status": "skipped",
+        "sent": 0,
+        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
+      },
+      "telegram": {
+        "status": "disabled",
+        "sent": 0
+      },
+      "sent_total": 1
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -112,6 +126,27 @@
     }
   },
   "vacancies": [
+    {
+      "id": "550d50430bd0d4d9",
+      "source": "robotaua",
+      "source_label": "Robota.ua",
+      "title": "QA-інженер (дистанційно)",
+      "company": "Школа Героїв, Благодійний фонд",
+      "url": "https://robota.ua/company9730978/vacancy11029249",
+      "location": "Киев",
+      "remote": true,
+      "salary": "",
+      "salary_usd": null,
+      "summary": "Графік вільний, можна обрати зручний час, поєднувати з іншою роботою. Зверніть увагу, немає стабільної зарплати. Наш бюджет - це донати від людей. Зараз донати є, але небагато. По суті ми команда ентузіастів, які пару годин на день у вільний час займ…",
+      "published_at": "2027-01-01T00:30:50Z",
+      "fetched_at": "2027-01-01T01:18:05Z",
+      "match_score": 45,
+      "matched_tags": [
+        "QA",
+        "Remote"
+      ],
+      "is_new": true
+    },
     {
       "id": "b9c1d2c9f1d0decc",
       "source": "dou",
