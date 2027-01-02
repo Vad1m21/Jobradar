@@ -2,16 +2,16 @@
   "meta": {
     "app_title": "Job Radar — QA Вакансії",
     "profile_name": "QA Engineer (Manual & Web)",
-    "last_run": "2027-01-01T22:48:46Z",
+    "last_run": "2027-01-02T03:13:29Z",
     "is_demo": false,
     "total_vacancies": 103,
-    "new_this_run": 1,
-    "fetched_raw": 168,
+    "new_this_run": 0,
+    "fetched_raw": 215,
     "check_interval_minutes": 15,
     "sources": {
       "djinni": {
         "status": "ok",
-        "count": 53,
+        "count": 50,
         "note": ""
       },
       "dou": {
@@ -25,9 +25,9 @@
         "note": "Work.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Work.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
       },
       "robotaua": {
-        "status": "blocked",
-        "count": 0,
-        "note": "Robota.ua блокує прямі запити з серверів GitHub (403). Увімкни підписку на листи Robota.ua через Email Alerts (IMAP) — працюватиме стабільно 24/7."
+        "status": "ok",
+        "count": 50,
+        "note": ""
       },
       "custom_rss": {
         "status": "skipped",
@@ -41,22 +41,8 @@
       }
     },
     "notifications": {
-      "attempted": 1,
-      "ntfy": {
-        "status": "ok",
-        "sent": 1,
-        "note": ""
-      },
-      "web_push": {
-        "status": "skipped",
-        "sent": 0,
-        "note": "Не задано VAPID_PRIVATE_KEY / PUSH_SUBSCRIPTIONS"
-      },
-      "telegram": {
-        "status": "disabled",
-        "sent": 0
-      },
-      "sent_total": 1
+      "status": "skipped",
+      "sent_total": 0
     },
     "filters_snapshot": {
       "include_keywords": [
@@ -145,7 +131,7 @@
         "QA",
         "Manual"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "id": "64a7c4abd21b689c",
